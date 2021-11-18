@@ -1,5 +1,3 @@
-# Current Policies (will be altered over time)
-
 ## Issues
 - Ideas are to be made into issues, placed in the to-do list and discussed
 - Rejected ideas are to be placed in archive
