@@ -1,4 +1,4 @@
-## Issues
+## Issues Policies
 - Ideas are to be made into issues, placed in the to-do list and discussed
 - Rejected ideas are to be placed in archive
 - Approved ideas are to be placed in progress and assigned 
