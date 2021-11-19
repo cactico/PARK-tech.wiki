@@ -10,4 +10,4 @@
 - If you do get one, talk with team and add to .gitignore as needed
 - Always pull at the start of the day to avoid merge conflicts
 - Always pull before a push to avoid merge conflicts
-- For merging, 
+- Pull requests/branches as of now will not be used but may be potentially incorporated in the future depending on the project
