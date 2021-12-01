@@ -1,5 +1,5 @@
 ## Deployment system
-- Deployment will be run by Raspberry Pi 3 and through Paul's internet route
+- Deployment will be run by Raspberry Pi 3 and through Paul's internet router
 - All files and commands have been added to the raspberry pi terminal
 - Raspberry Pi can be accessed through Virtual-Network-Computing View
 - Account name:  Password:
