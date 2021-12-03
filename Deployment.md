@@ -7,6 +7,6 @@
 - Once on Raspberry Pi, open the terminal
 - Type in "git clone https://github.com/MadCacti/PARK-tech" to connect to the git hub
 - Type in "git pull" to pull the code
-
+#Details
 - All code will be deploy and updated at the end of each week
 - DEADLINE: Every Saturday at 5:00
