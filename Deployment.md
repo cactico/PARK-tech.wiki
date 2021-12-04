@@ -9,4 +9,5 @@
 - Type in "git pull" to pull the code
 ### Details
 - All code will be deploy and updated at the end of each week
-- DEADLINE: Every Saturday at 5:00
+- DEADLINE: Every Thursday Night
+- Code will be reviewed on Friday for deployment by each member to verify
