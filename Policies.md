@@ -15,7 +15,7 @@
 # Deployment
 ## Deployment system
 
-- Deployment will be run by Raspberry Pi 3 and through Paul's internet router
+- Deployment will be run by Raspberry Pi 3(?) and through Paul's internet router, or AWS as a backup
 - All files and commands have been added to the raspberry pi terminal
 - Raspberry Pi can be accessed through Virtual-Network-Computing View
 - Account name:  Password:
@@ -24,6 +24,10 @@
 - Type in "git clone https://github.com/MadCacti/PARK-tech" to connect to the git hub
 - Type in "git pull" to pull the code
 ### Details
-- All code will be deployed and updated at the end of each week
+- All code before the end of class on Thursdays are to be pushed collectively.
+- You may work afterwards individually, but have distinct deadline:
 - DEADLINE: Every Thursday at 6pm (push code)
+- Once proper commits are pushed, close and move appropriate issues and scrumboard tasks.
+- Update README and Timebox
+- Review Ticket to be updated with what's completed as final update, then send to teacher for live review with runtime link.
 - Code will be reviewed and deployed at 7pm
