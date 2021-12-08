@@ -30,4 +30,3 @@
 - Once proper commits are pushed, close and move appropriate issues and scrumboard tasks.
 - Update README and Timebox
 - Review Ticket to be updated with what's completed as final update, then send to teacher for live review with runtime link.
-- Code will be reviewed and deployed at 7pm
