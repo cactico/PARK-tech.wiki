@@ -24,6 +24,6 @@
 - Type in "git clone https://github.com/MadCacti/PARK-tech" to connect to the git hub
 - Type in "git pull" to pull the code
 ### Details
-- All code will be deploy and updated at the end of each week
-- DEADLINE: Every Thursday Night
-- Code will be reviewed on Friday for deployment by each member to verify
+- All code will be deployed and updated at the end of each week
+- DEADLINE: Every Thursday at 6pm (push code)
+- Code will be reviewed and deployed at 7pm
