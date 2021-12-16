@@ -28,3 +28,5 @@
 - Once proper commits are pushed, close and move appropriate issues and scrumboard tasks.
 - Update README and Timebox
 - Review Ticket to be updated with what's completed as final update, then send to teacher for live review with runtime link.
+### Screenshot of HTTPS runtime: 
+<img width="683" alt="httpsscreen" src="https://user-images.githubusercontent.com/45216311/146446105-46a30aee-d7d3-4a54-b026-4d2214ef089d.PNG">
