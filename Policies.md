@@ -28,5 +28,9 @@
 - Once proper commits are pushed, close and move appropriate issues and scrumboard tasks.
 - Update README and Timebox
 - Review Ticket to be updated with what's completed as final update, then send to teacher for live review with runtime link.
-### Screenshot of HTTPS runtime: 
+
+### Screenshot of HTTPS nginx config file for reference: 
 <img width="683" alt="httpsscreen" src="https://user-images.githubusercontent.com/45216311/146446105-46a30aee-d7d3-4a54-b026-4d2214ef089d.PNG">
+
+###Screenshot of Service file for reference:
+<img width="668" alt="serviceconfig" src="https://user-images.githubusercontent.com/45216311/146446526-136f3c39-302e-4172-88b5-e53fc91e241a.PNG">
