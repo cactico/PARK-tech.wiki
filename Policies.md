@@ -32,5 +32,5 @@
 ### Screenshot of HTTPS nginx config file for reference: 
 <img width="683" alt="httpsscreen" src="https://user-images.githubusercontent.com/45216311/146446105-46a30aee-d7d3-4a54-b026-4d2214ef089d.PNG">
 
-###Screenshot of Service file for reference:
+### Screenshot of Service file for reference:
 <img width="668" alt="serviceconfig" src="https://user-images.githubusercontent.com/45216311/146446526-136f3c39-302e-4172-88b5-e53fc91e241a.PNG">
