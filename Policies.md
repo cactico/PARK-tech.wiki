@@ -20,7 +20,8 @@
 - Raspberry Pi can be accessed through Virtual-Network-Computing View and will be shared by email
 ## Updating Code
 - Once on Raspberry Pi, open the terminal
-- Type in "git pull" to pull the code
+- Type in "git pull" to pull the code(make sure you have "/PARK-tech" before it
+- To enable service, type "sudo systemctl start homesite.service" and do that two more times replacing start with "enable" and "status"
 ### Details
 - All code before the end of class on Thursdays are to be pushed collectively.
 - You may work afterwards individually, but have distinct deadline:
