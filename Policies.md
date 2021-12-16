@@ -22,13 +22,13 @@
 - Once on Raspberry Pi, open the terminal
 - Type in "git pull" to pull the code(make sure you have "/PARK-tech" before it
 - To enable service, type "sudo systemctl start homesite.service" and do that two more times replacing start with "enable" and "status"
-- List:
-git pull
-sudo pip install -r requirements.txt
-sudo systemctl start homesite.service
-sudo systemctl enable homesite.service
-sudo systemctl status homesite.service
-and then check it at the very end
+- **List:**
+- git pull
+- sudo pip install -r requirements.txt
+- sudo systemctl start homesite.service
+- sudo systemctl enable homesite.service
+- sudo systemctl status homesite.service
+- and then check runtime https://parktech.cf
 
 ### Details
 - All code before the end of class on Thursdays are to be pushed collectively.
