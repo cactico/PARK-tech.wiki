@@ -15,13 +15,11 @@
 # Deployment
 ## Deployment system
 
-- Deployment will be run by Raspberry Pi 3(?) and through Paul's internet router, or AWS as a backup
-- All files and commands have been added to the raspberry pi terminal
-- Raspberry Pi can be accessed through Virtual-Network-Computing View
-- Account name:  Password:
+- Deployment will be run by Raspberry Pi or AWS as a backup
+- All files and commands have been added to the raspberry pi terminal/AWS
+- Raspberry Pi can be accessed through Virtual-Network-Computing View and will be shared by email
 ## Updating Code
 - Once on Raspberry Pi, open the terminal
-- Type in "git clone https://github.com/MadCacti/PARK-tech" to connect to the git hub
 - Type in "git pull" to pull the code
 ### Details
 - All code before the end of class on Thursdays are to be pushed collectively.
