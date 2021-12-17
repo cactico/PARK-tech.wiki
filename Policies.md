@@ -15,20 +15,14 @@
 # Deployment
 ## Deployment system
 
-- Deployment will be run by Raspberry Pi or AWS as a backup
-- All files and commands have been added to the raspberry pi terminal/AWS
+- Deployment will be run by Raspberry Pi
+- All files and commands have been added to the raspberry pi terminal
 - Raspberry Pi can be accessed through Virtual-Network-Computing View and will be shared by email
 ## Updating Code
 - Once on Raspberry Pi, open the terminal
-- Type in "git pull" to pull the code(make sure you have "/PARK-tech" before it
-- To enable service, type "sudo systemctl start homesite.service" and do that two more times replacing start with "enable" and "status"
-- **List:**
-- git pull
-- sudo pip install -r requirements.txt
-- sudo systemctl start homesite.service
-- sudo systemctl enable homesite.service
-- sudo systemctl status homesite.service
-- and then check runtime https://parktech.cf
+- Type in "git pull" to pull the code(make sure you have "/PARK-tech" before it)
+- If something was added to requirements.txt type in "sudo pip install -r requirements.txt"
+- Lastly, restart service with "sudo systemctl restart homesite.service"
 
 ### Details
 - All code before the end of class on Thursdays are to be pushed collectively.
@@ -39,7 +33,7 @@
 - Review Ticket to be updated with what's completed as final update, then send to teacher for live review with runtime link.
 
 ### Screenshot of HTTPS nginx config file for reference: 
-<img width="683" alt="httpsscreen" src="https://user-images.githubusercontent.com/45216311/146446105-46a30aee-d7d3-4a54-b026-4d2214ef089d.PNG">
+<img width="683" alt="httpsscreen" src="https://cdn.discordapp.com/attachments/749509501773807677/921201293039648768/Screen_Shot_2021-12-16_at_4.43.11_PM.png">
 
 ### Screenshot of Service file for reference:
 <img width="668" alt="serviceconfig" src="https://user-images.githubusercontent.com/45216311/146446526-136f3c39-302e-4172-88b5-e53fc91e241a.PNG">
