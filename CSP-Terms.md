@@ -9,9 +9,9 @@ Data compression methods: Lossless: restores and rebuilt the data in its origina
 Metadata
 Data that provides information about other data
 Computer Network, Parallel/Distributed computing
-
+a set of computers sharing resources located on or provided by network nodes; Parallel: Distributed
 Protocol, TCP/IP, HTTP, GET, POST
-
+```hey
 Library, Dependencies, Import
 
 Web API, REST, FETCH, Async, Request, Response
