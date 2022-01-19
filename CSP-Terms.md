@@ -24,6 +24,6 @@ Code Sequence, Procedures/Functions, Procedural Abstraction
 
 OOP, Class, Attribute, Method, Object
 
-CRUD
+CRUD - create, read, update, delete
 
 Sort, Search-Linear/Binary
