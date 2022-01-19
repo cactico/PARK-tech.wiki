@@ -1,7 +1,7 @@
 # List of Tech Terms
 
 Binary/Hexadecimal, Bit, Nibble, Byte
-
+Values for each number system: Binary: 0,1 Hexadecimal: 0-9, A-F; Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits
 Data, Data Abstraction
 
 Lossless/Lossy Compression
