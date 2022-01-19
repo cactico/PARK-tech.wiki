@@ -1,13 +1,29 @@
-Binary/Hexadecimal, Bit, Nibble, Byte, Lossless/Lossy Compression, Metadata
+# List of Tech Terms
+
+Binary/Hexadecimal, Bit, Nibble, Byte
+
+Data, Data Abstraction
+
+Lossless/Lossy Compression
+
+Metadata
 
 Computer Network, Parallel/Distributed computing
 
 Protocol, TCP/IP, HTTP, GET, POST
 
-MVC, CRUD, FETCH, Async, REST, API/Library
+Library, Dependencies, Import
+
+Web API, REST, FETCH, Async, Request, Response
+
+Blueprints
+
+MVC
+
+Code Sequence, Procedures/Functions, Procedural Abstraction
 
 OOP, Class, Attribute, Method, Object
 
-Procedures/Functions, Data/procedural Abstraction
+CRUD
 
-Sort, Search-Linear/Binary, Blueprints
+Sort, Search-Linear/Binary
