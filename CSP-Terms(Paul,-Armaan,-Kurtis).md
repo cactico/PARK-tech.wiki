@@ -16,6 +16,8 @@
 - - Procedures/Functions - a small portion of the code that does a specific task (Example: [crud.py](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/app_crud.py))
 - - Procedural Abstraction - knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
 - **OOP, Class, Attribute, Method, Object:**
+<img width="250" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
+
 - - OOP - object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
 - - Class - a blueprint that contains smaller things, like functions
 - - Attribute - the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
