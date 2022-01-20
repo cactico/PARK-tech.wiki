@@ -1,6 +1,5 @@
 # Terms with Examples
-- Binary/Hexadecimal, Bit, Nibble, Byte
-- Values for each number system: Binary: 0,1 Hexadecimal: 0-9 & A-F; Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data, 
+- Binary/Hexadecimal, Bit, Nibble, Byte: Values for each number system: Binary: 0,1 Hexadecimal: 0-9 & A-F; Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data, 
 - Data Abstraction: the reduction of a particular body of data to a simplified representation of the whole 
 - Lossless: restored and rebuilt the data in its original form, after decompression
 - Lossy Compression: does not restored the data in its original form, after decompression
@@ -10,7 +9,7 @@
 - - Distributed: we have multiple autonomous computers which seem to the user as a single system.
 - MVC (Model View Controller): used for developing user interfaces that divide the related program logic into three interconnected elements
 - Code Sequence, Procedures/Functions, Procedural Abstraction - 
-- - Code sequence - a set of instructions (Example: main.py)
+- - Code sequence - a set of instructions (Example: [main.py](https://github.com/MadCacti/PARK-tech/blob/main/main.py))
 - - Procedures/Functions - a small portion of the code that does a specific task (Example: crud.py)
 - - Procedural Abstraction - knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
 - OOP, Class, Attribute, Method, Object: 
