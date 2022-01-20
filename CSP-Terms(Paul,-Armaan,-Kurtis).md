@@ -37,3 +37,4 @@
 <img width="250" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
 
 - - Binary Search is first sorting the list, then splitting it in half, and then choosing one half. If the value is too low or too high for that half, move onto the other half, and split that one up. As you keep dividing the list, eventually you will find your target.
+<img width="250" src="https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png">
