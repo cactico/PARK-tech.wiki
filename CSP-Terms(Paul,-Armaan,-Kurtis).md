@@ -1,7 +1,7 @@
 # Terms with Examples
 - **Binary/Hexadecimal, Bit, Nibble, Byte: Values for each number system: Binary:** 0,1 Hexadecimal: 0-9 & A-F; Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
 <img width="250" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
-<img width="250" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
+<img width="150" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
 
 - **Data Abstraction:** the reduction of a particular body of data to a simplified representation of the whole 
 - **Lossless:** restored and rebuilt the data in its original form, after decompression
