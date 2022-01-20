@@ -4,7 +4,7 @@ Values for each number system: Binary: 0,1 Hexadecimal: 0-9 & A-F; Bit: smallest
 Data Abstraction: the reduction of a particular body of data to a simplified representation of the whole 
 Lossless: restored and rebuilt the data in its original form, after decompression
 Lossy Compression: does not restored the data in its original form, after decompression
-Metadata: data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
+-Metadata: data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
 Computer Network:* 
 A set of computers sharing resources located on or provided by network nodes
 Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
