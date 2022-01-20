@@ -33,7 +33,19 @@ from newsapi.newsapi_client import NewsApiClient
 from templates.crud.app_crud import app_crud
 ```
 
-- Web API {Google Translate API} ([Lines 87-229](https://github.com/MadCacti/PARK-tech/blob/main/templates/profiles/armaan.html))
+- Web API
+```
+    url = "https://trivia-by-api-ninjas.p.rapidapi.com/v1/trivia"
+    querystring = {"category":"sciencenature","limit":"1"}
+    headers = {
+        'x-rapidapi-host': "trivia-by-api-ninjas.p.rapidapi.com",
+        'x-rapidapi-key': "6279ac9b7amsh7dc015c7d7746fbp1f4d65jsn125b0c500438"
+    }
+    response = requests.request("GET", url, headers=headers, params=querystring)
+    output = json.loads(response.text)
+    print(output)
+    return render_template("profiles/kurtis.html", question=output)
+```
 
 - CRUD ([Python](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/templates/crud/crud.html))
 
