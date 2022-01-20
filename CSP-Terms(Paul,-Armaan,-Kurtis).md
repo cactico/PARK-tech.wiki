@@ -22,13 +22,16 @@
 - - Method - a part of a class, a function inside of a class
 - - Object - the variable inside of a class
 
-- Import Examples ```import json
+- Import Examples 
+```
+import json
 import app as app
 import requests
 from flask import Flask, render_template, request
 from __init__ import app
 from newsapi.newsapi_client import NewsApiClient
-from templates.crud.app_crud import app_crud```
+from templates.crud.app_crud import app_crud
+```
 
 - Web API {Google Translate API} ([Lines 87-229](https://github.com/MadCacti/PARK-tech/blob/main/templates/profiles/armaan.html))
 
