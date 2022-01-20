@@ -10,6 +10,8 @@
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
 - - Distributed: we have multiple autonomous computers which seem to the user as a single system.
+<img width="500" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
+
 - **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements
 <img width="500" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
