@@ -22,9 +22,8 @@
 - - Method - a part of a class, a function inside of a class
 - - Object - the variable inside of a class
 
-- Import Examples ```import json
-
-# import app as app
+- Import Examples ```import json```
+import app as app
 import requests
 from flask import Flask, render_template, request
 from __init__ import app
