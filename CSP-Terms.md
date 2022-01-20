@@ -1,23 +1,22 @@
 # Terms with Examples
 - Binary/Hexadecimal, Bit, Nibble, Byte
 - Values for each number system: Binary: 0,1 Hexadecimal: 0-9 & A-F; Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data, 
-Data Abstraction: the reduction of a particular body of data to a simplified representation of the whole 
-Lossless: restored and rebuilt the data in its original form, after decompression
-Lossy Compression: does not restored the data in its original form, after decompression
--Metadata: data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
-Computer Network:* 
-A set of computers sharing resources located on or provided by network nodes
-Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
-Distributed: we have multiple autonomous computers which seem to the user as a single system.
-MVC (Model View Controller): used for developing user interfaces that divide the related program logic into three interconnected elements
-Code Sequence, Procedures/Functions, Procedural Abstraction - 
-Code sequence - a set of instructions (Example: main.py)
-Procedures/Functions - a small portion of the code that does a specific task (Example: crud.py)
-Procedural Abstraction - knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
+- Data Abstraction: the reduction of a particular body of data to a simplified representation of the whole 
+- Lossless: restored and rebuilt the data in its original form, after decompression
+- Lossy Compression: does not restored the data in its original form, after decompression
+- Metadata: data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
+-Computer Network: A set of computers sharing resources located on or provided by network nodes
+-- Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
+- - Distributed: we have multiple autonomous computers which seem to the user as a single system.
+- MVC (Model View Controller): used for developing user interfaces that divide the related program logic into three interconnected elements
+- Code Sequence, Procedures/Functions, Procedural Abstraction - 
+- Code sequence - a set of instructions (Example: main.py)
+- Procedures/Functions - a small portion of the code that does a specific task (Example: crud.py)
+- Procedural Abstraction - knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
 OOP, Class, Attribute, Method, Object: 
 OOP - object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
 Class - a blueprint that contains smaller things, like functions
-Attribute - the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
+-- Attribute - the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
 Method - a part of a class, a function inside of a class
 Object - the variable inside of a class
 Import (Lines 1-8)
