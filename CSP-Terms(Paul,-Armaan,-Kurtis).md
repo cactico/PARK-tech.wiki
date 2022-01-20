@@ -21,6 +21,8 @@
 - - Attribute - the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
 - - Method - a part of a class, a function inside of a class
 - - Object - the variable inside of a class
+<img width="250" src="https://miro.medium.com/max/1400/1*6CY-uc5qaR9bLPRu104luQ.png">
+
 
 - Import Examples 
 ```
