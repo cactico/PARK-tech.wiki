@@ -7,6 +7,8 @@
 - **Lossless:** restored and rebuilt the data in its original form, after decompression
 - **Lossy Compression:** does not restore the data in its original form, after decompression
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
+<img width="500" src="https://124135-361502-raikfcquaxqncofqfm.stackpathdns.com/asset/img/banners/kb/data-glossary/metadata_v2.png">
+
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
 - - Distributed: we have multiple autonomous computers which seem to the user as a single system.
