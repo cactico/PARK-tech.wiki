@@ -18,6 +18,7 @@
 **Metadata:** Data, or background information about certain data. 
 - **Ex:** [RGB Lab Code](https://drive.google.com/file/d/1l8uRnTh6FGXMLXf24Frtr56xy2bbJlj_/view?usp=sharing) and [RGB image on website](https://drive.google.com/file/d/1WKKz2eWaX_v9P92rXh2PeYQ86zHK-QTl/view?usp=sharing)
 
+** Protocol: ** An official procedure or system of rules that act as guidelines for computers systems and networks like HTTP, HTTPS, etc.
 
 **TCP/IP:** The two primary components of the Internet Protocol suite and allows for computers to communicate across the Internet and networks.
 
