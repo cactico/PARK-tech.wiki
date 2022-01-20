@@ -1,7 +1,7 @@
 # Terms with Examples
 - **Binary/Hexadecimal, Bit, Nibble, Byte: Values for each number system: Binary:** 0,1 Hexadecimal: 0-9 & A-F; Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
-<img width="250" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
-<img width="150" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
+<img width="500" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
+<img width="300" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
 
 - **Data Abstraction:** the reduction of a particular body of data to a simplified representation of the whole 
 - **Lossless:** restored and rebuilt the data in its original form, after decompression
@@ -16,14 +16,14 @@
 - - Procedures/Functions - a small portion of the code that does a specific task (Example: [crud.py](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/app_crud.py))
 - - Procedural Abstraction - knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
 - **OOP, Class, Attribute, Method, Object:**
-<img width="250" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
+<img width="500" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
 
 - - OOP - object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
 - - Class - a blueprint that contains smaller things, like functions
 - - Attribute - the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
 - - Method - a part of a class, a function inside of a class
 - - Object - the variable inside of a class
-<img width="250" src="https://miro.medium.com/max/1400/1*6CY-uc5qaR9bLPRu104luQ.png">
+<img width="500" src="https://miro.medium.com/max/1400/1*6CY-uc5qaR9bLPRu104luQ.png">
 
 
 - Import Examples 
@@ -61,7 +61,7 @@ from templates.crud.app_crud import app_crud
 - **Search-Linear/Binary:**
 - - Search is to look for something. 
 - - Linear Search is when you go one by one in a line until the item is found. This is effective in small lists.
-<img width="250" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
+<img width="500" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
 
 - - Binary Search is first sorting the list, then splitting it in half, and then choosing one half. If the value is too low or too high for that half, move onto the other half, and split that one up. As you keep dividing the list, eventually you will find your target.
-<img width="250" src="https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png">
+<img width="500" src="https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png">
