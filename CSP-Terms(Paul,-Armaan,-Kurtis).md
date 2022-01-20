@@ -1,5 +1,6 @@
 # Terms with Examples
 - **Binary/Hexadecimal, Bit, Nibble, Byte: Values for each number system: Binary:** 0,1 Hexadecimal: 0-9 & A-F; Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data, 
+<img width="150" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
 - **Data Abstraction:** the reduction of a particular body of data to a simplified representation of the whole 
 - **Lossless:** restored and rebuilt the data in its original form, after decompression
 - **Lossy Compression:** does not restored the data in its original form, after decompression
@@ -33,6 +34,6 @@
 - **Search-Linear/Binary:**
 - - Search is to look for something. 
 - - Linear Search is when you go one by one in a line until the item is found. This is effective in small lists.
-<img width="250" alt="serviceconfig" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
+<img width="250" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
 
 - - Binary Search is first sorting the list, then splitting it in half, and then choosing one half. If the value is too low or too high for that half, move onto the other half, and split that one up. As you keep dividing the list, eventually you will find your target.
