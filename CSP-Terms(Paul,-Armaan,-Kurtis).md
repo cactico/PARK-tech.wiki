@@ -33,4 +33,6 @@
 - **Search-Linear/Binary:**
 - - Search is to look for something. 
 - - Linear Search is when you go one by one in a line until the item is found. This is effective in small lists.
+<img width="250" alt="serviceconfig" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
+
 - - Binary Search is first sorting the list, then splitting it in half, and then choosing one half. If the value is too low or too high for that half, move onto the other half, and split that one up. As you keep dividing the list, eventually you will find your target.
