@@ -5,12 +5,14 @@
 
 - **Data Abstraction:** the reduction of a particular body of data to a simplified representation of the whole 
 - **Lossless:** restored and rebuilt the data in its original form, after decompression
-- **Lossy Compression:** does not restored the data in its original form, after decompression
+- **Lossy Compression:** does not restore the data in its original form, after decompression
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
 - - Distributed: we have multiple autonomous computers which seem to the user as a single system.
 - **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements
+<img width="500" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
+
 - **Code Sequence, Procedures/Functions, Procedural Abstraction**
 - - Code sequence - a set of instructions (Example: [main.py](https://github.com/MadCacti/PARK-tech/blob/main/main.py))
 - - Procedures/Functions - a small portion of the code that does a specific task (Example: [crud.py](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/app_crud.py))
