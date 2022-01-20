@@ -7,7 +7,7 @@
 - Metadata: data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
 -Computer Network: A set of computers sharing resources located on or provided by network nodes
 -- Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
-- - Distributed: we have multiple autonomous computers which seem to the user as a single system.
+ - Distributed: we have multiple autonomous computers which seem to the user as a single system.
 - MVC (Model View Controller): used for developing user interfaces that divide the related program logic into three interconnected elements
 - Code Sequence, Procedures/Functions, Procedural Abstraction - 
 - Code sequence - a set of instructions (Example: main.py)
