@@ -42,7 +42,7 @@ def create(self):
             "query": "by_alc"  # This is for fun, a little watermark
         }
 ```
-- - Code sequence - a set of instructions (Example: [main.py](https://github.com/MadCacti/PARK-tech/blob/main/main.py))
+- - Code sequence - a set of instructions (Example: [1](https://github.com/MadCacti/PARK-tech/blob/main/main.py))
 - - Procedures/Functions - a small portion of the code that does a specific task (Example: [crud.py](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/app_crud.py))
 - - Procedural Abstraction - knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
 <img width="500" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
