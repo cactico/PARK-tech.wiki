@@ -96,7 +96,7 @@ def kurtis():
 Somewhat of a standardization of APIs(from what I know) and is simply a set of constraints for APIS. Can use, GET, PUT, POST, DELETE which is similar to the CRUD model of Create, Read, Update, Delete.
 
 ## FETCH/Async (Aadya)
-With Fetch, you get a response and then process that response to look at data within it. Fetch also allows for an asynchronous operation between Javascript and backend where you don't have to wait for the result. Asynchronous data access occurs within our database.
+With Fetch, you get a response and then process that response to look at data within it. Fetch also allows for an asynchronous operation between Javascript and backend where you don't have to wait for the result. Asynchronous data access occurs within our database. [crud directory with the search operation](https://github.com/Tyler929/WalkieTalkies/tree/main/crud).
 
 ## Request/Response (Raiden)
 They go hand-in-hand similar to GET and POST
@@ -271,3 +271,4 @@ Sorting helps organize a list or set of items in a specific order. Efficient sor
 
 ## Search-Linear/Binary (Katie)
 Binary Search works by identifying a middle number and splitting the list of numbers into 2 bounds. It repeatedly continues this pattern until the desired number is found. 
+
