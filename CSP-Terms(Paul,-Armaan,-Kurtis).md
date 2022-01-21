@@ -8,7 +8,7 @@
 - **Lossy Compression:** does not restore the data in its original form, after decompression
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
 <img width="500" src="https://124135-361502-raikfcquaxqncofqfm.stackpathdns.com/asset/img/banners/kb/data-glossary/metadata_v2.png">
-<img width="400" src="https://user-images.githubusercontent.com/45216311/150406768-84966b16-627a-4d9f-b5e9-d330d3a85f30.png">
+<img width="600" src="https://user-images.githubusercontent.com/45216311/150406768-84966b16-627a-4d9f-b5e9-d330d3a85f30.png">
 
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
