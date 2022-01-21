@@ -65,6 +65,8 @@ class Users(db.Model):
 
 
 - Import Examples 
+- - Important for structuring your code effectively
+- - Using imports properly will make you more productive, allowing you to reuse code while keeping your projects maintainable.
 ```
 import json
 import app as app
