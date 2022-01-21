@@ -1,21 +1,21 @@
 # Terms with Examples
 - **Binary/Hexadecimal, Bit, Nibble, Byte: Values for each number system: Binary:** 0,1 Hexadecimal: 0-9 & A-F; Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
-<img width="200" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
-<img width="100" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
+<img width="240" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
+<img width="190" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
 
 - **Data Abstraction:** the reduction of a particular body of data to a simplified representation of the whole 
 - **Lossless:** restored and rebuilt the data in its original form, after decompression
 - **Lossy Compression:** does not restore the data in its original form, after decompression
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
-<img width="500" src="https://124135-361502-raikfcquaxqncofqfm.stackpathdns.com/asset/img/banners/kb/data-glossary/metadata_v2.png">
+<img width="240" src="https://124135-361502-raikfcquaxqncofqfm.stackpathdns.com/asset/img/banners/kb/data-glossary/metadata_v2.png">
 
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
 - - Distributed: we have multiple autonomous computers which seem to the user as a single system.
-<img width="200" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
+<img width="300" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
 
 - **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements
-<img width="200" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
+<img width="30000" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
 - **Code Sequence, Procedures/Functions, Procedural Abstraction**
 ```
