@@ -76,6 +76,7 @@ from templates.crud.app_crud import app_crud
 ```
 
 - Web API
+- - An application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used
 ```
     url = "https://trivia-by-api-ninjas.p.rapidapi.com/v1/trivia"
     querystring = {"category":"sciencenature","limit":"1"}
@@ -115,6 +116,7 @@ def model_tester():
 - - Search is to look for something. 
 - - Linear Search is when you go one by one in a line until the item is found. This is effective in small lists.
 <img width="200" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
+
 ```
 def is_palindrome(self):
         c = self._az09
@@ -131,6 +133,5 @@ def is_palindrome(self):
                 return
         self._is_a_palindrom
 ```
-
 - - Binary Search is first sorting the list, then splitting it in half, and then choosing one half. If the value is too low or too high for that half, move onto the other half, and split that one up. As you keep dividing the list, eventually you will find your target.
 <img width="200" src="https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png">
