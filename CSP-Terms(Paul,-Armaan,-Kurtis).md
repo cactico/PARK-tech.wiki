@@ -49,6 +49,15 @@ def create(self):
 - **OOP, Class, Attribute, Method, Object:**
 - - OOP - object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
 - - Class - a blueprint that contains smaller things, like functions
+```
+class Users(db.Model):
+    # define the Users schema
+    userID = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(255), unique=False, nullable=False)
+    email = db.Column(db.String(255), unique=True, nullable=False)
+    password = db.Column(db.String(255), unique=False, nullable=False)
+    phone = db.Column(db.String(255), unique=False, nullable=False)
+```
 - - Attribute - the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
 - - Method - a part of a class, a function inside of a class
 - - Object - the variable inside of a class
