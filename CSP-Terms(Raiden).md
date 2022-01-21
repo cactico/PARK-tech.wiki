@@ -62,7 +62,7 @@ Ex: When creating an app route for the website, some methods can be established 
 @app.route('/katie', methods=['GET', 'POST'])
 ```
 
-##Import
+## Import
 Importing allows references to external code or libraries, which makes coding much easier.
 Ex: From the same example, you can import from a library when you need specific functions and other things.
 ```
