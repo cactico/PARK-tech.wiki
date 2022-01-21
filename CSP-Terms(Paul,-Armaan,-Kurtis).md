@@ -89,17 +89,48 @@ from templates.crud.app_crud import app_crud
     return render_template("profiles/kurtis.html", question=output)
 ```
 
-- CRUD ([Python](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/templates/crud/crud.html))
 
 - CRUD ([HTML](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/templates/crud/crud.html))
-
+```
+def model_tester():
+    print("--------------------------")
+    print("Seed Data for Table: users")
+    print("--------------------------")
+    db.create_all()
+    """Tester data for table"""
+    u1 = Users(name='Thomas Edison', email='tedison@example.com', password='123toby', phone="1111111111")
+    u2 = Users(name='Nicholas Tesla', email='ntesla@example.com', password='123niko', phone="1111112222")
+    u3 = Users(name='Alexander Graham Bell', email='agbell@example.com', password='123lex', phone="1111113333")
+    u4 = Users(name='Eli Whitney', email='eliw@example.com', password='123whit', phone="1111114444")
+    u5 = Users(name='John Mortensen', email='jmort1021@gmail.com', password='123qwerty', phone="8587754956")
+    u6 = Users(name='John Mortensen', email='jmort1021@yahoo.com', password='123qwerty', phone="8587754956")
+    # U7 intended to fail as duplicate key
+    u7 = Users(name='John Mortensen', email='jmort1021@yahoo.com', password='123qwerty', phone="8586791294")
+    table = [u1, u2, u3, u4, u5, u6, u7]
+```
 
 - **Sort:** is to arrange data in an orderly sequence. 
  
 - **Search-Linear/Binary:**
 - - Search is to look for something. 
 - - Linear Search is when you go one by one in a line until the item is found. This is effective in small lists.
-<img width="500" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
+<img width="200" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
+```
+def is_palindrome(self):
+        c = self._az09
+        # Run loop from 0 to len/2 of string (middle is exit point)
+        tests = int(len(c) / 2)
+        for i in range(0, tests):
+            front = c[i];
+            back = c[len(c) - i - 1]
+            if front.lower() == back.lower():
+                self.logger(front, back, True)
+                self._tests += 1
+            else:
+                self.logger(front, back, False)
+                return
+        self._is_a_palindrom
+```
 
 - - Binary Search is first sorting the list, then splitting it in half, and then choosing one half. If the value is too low or too high for that half, move onto the other half, and split that one up. As you keep dividing the list, eventually you will find your target.
-<img width="500" src="https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png">
+<img width="200" src="https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png">
