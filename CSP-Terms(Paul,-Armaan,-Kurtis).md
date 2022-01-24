@@ -14,9 +14,9 @@
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
 - - Distributed: we have multiple autonomous computers which seem to the user as a single system.
 <img width="500" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
+
 - **Protocol, TCP/IP, HTTP, GET, POST**
--**Blue Prints**
-, REST, FETCH, Async, Request, Response
+- **Blue Prints**
 - **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements
 <img width="500" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
@@ -67,7 +67,7 @@ class Users(db.Model):
 <img width="500" src="https://miro.medium.com/max/1400/1*6CY-uc5qaR9bLPRu104luQ.png">
 
 
-- Library, Dependencies, Import
+- **Library, Dependencies, Import**
 - - Important for structuring your code effectively
 - - Using imports properly will make you more productive, allowing you to reuse code while keeping your projects maintainable.
 ```
@@ -80,7 +80,7 @@ from newsapi.newsapi_client import NewsApiClient
 from templates.crud.app_crud import app_crud
 ```
 
-- Web API,REST, FETCH, Async, Request, Response
+- **Web API,REST, FETCH, Async, Request, Response**
 - - An application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used
 ```
     url = "https://trivia-by-api-ninjas.p.rapidapi.com/v1/trivia"
