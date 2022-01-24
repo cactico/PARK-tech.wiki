@@ -25,7 +25,7 @@ https://park-tech.tk
 ```
 @app.route('/paul', methods=['GET', 'POST'])
 ```
-- **Blue Prints**: defines a collection of views, templates and static assets. So it is kind of like extending base layouts. It also rewrites the overall application or website.
+- **Blue Prints**: defines a collection of views, templates and static assets. It also rewrites the overall application or website. Similar to extending base.layouts.
 ```
 from flask import Flask
 from flask_sqlalchemy import SQLAlchemy
@@ -42,7 +42,13 @@ Migrate(app, db)
 ```
 Init.py
 ```
+from flask import Blueprint, render_template
 
+app_y2022 = Blueprint('y2022', __name__,
+                      url_prefix='/y2022',
+                      template_folder='templates',
+                      static_folder='static', static_url_path='/static/assets')
+```
 - **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements
 <img width="500" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
