@@ -32,7 +32,8 @@ https://park-tech.tk
 ```
 @app.route('/paul', methods=['GET', 'POST'])
 ```
-- **Blueprints**: defines a collection of views, templates and static assets. It also rewrites the overall application or website. Similar to extending base.layouts.
+#Blueprints
+- defines a collection of views, templates and static assets. It also rewrites the overall application or website. Similar to extending base.layouts.
 ```
 from flask import Flask
 from flask_sqlalchemy import SQLAlchemy
@@ -56,7 +57,8 @@ app_y2022 = Blueprint('y2022', __name__,
                       template_folder='templates',
                       static_folder='static', static_url_path='/static/assets')
 ```
-- **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements. The model is the backend part of the system where the algorithms and procedure are located that take in inputs and produce outputs. The View is the frontend which contains the html file and allows the user to access the controller to put in input and receive outputs.
+# MVC (Model View Controller)
+- used for developing user interfaces that divide the related program logic into three interconnected elements. The model is the backend part of the system where the algorithms and procedure are located that take in inputs and produce outputs. The View is the frontend which contains the html file and allows the user to access the controller to put in input and receive outputs.
 <img width="800" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
 # Code Sequence, Procedures/Functions, Procedural Abstraction
@@ -89,8 +91,8 @@ def create(self):
 <img width="800" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
 
 # OOP, Class, Attribute, Method, Object 
-- - OOP - object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
-- - Class - a blueprint that contains smaller things, like functions
+- - OOP: object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
+- - Class: a blueprint that contains smaller things, like functions
 ```
 class Users(db.Model):
     # define the Users schema
@@ -100,13 +102,13 @@ class Users(db.Model):
     password = db.Column(db.String(255), unique=False, nullable=False)
     phone = db.Column(db.String(255), unique=False, nullable=False)
 ```
-- - Attribute - the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
-- - Method - a part of a class, a function inside of a class
-- - Object - the variable inside of a class
+- - Attribute: the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
+- - Method: a part of a class, a function inside of a class
+- - Object: the variable inside of a class
 <img width="800" src="https://miro.medium.com/max/1400/1*6CY-uc5qaR9bLPRu104luQ.png">
 
 
-- **Library, Dependencies, Import**
+# Library, Dependencies, Import
 - Library: A library lets coders use already existing code in collections to make coding easier and more efficient. Coders can also code with confidence. Ex: Flask, Flask_restful and requests are all considered libraries here.
 ```
 from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
@@ -127,7 +129,7 @@ from templates.crud.app_crud import app_crud
 ```
 
 # Web API, REST, FETCH, Async, Request, Response
-- - An application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used)
+- Web API: An application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used)
 ```
     url = "https://trivia-by-api-ninjas.p.rapidapi.com/v1/trivia"
     querystring = {"category":"sciencenature","limit":"1"}
@@ -140,12 +142,12 @@ from templates.crud.app_crud import app_crud
     print(output)
     return render_template("profiles/kurtis.html", question=output)
 ```
-- REST - an API that follows the REST principles. REST principles are that the API requests should look the same, the client and the server are independent, it should not require server-side sessions, resources can be stored in the client or the server, and that there are many layers(client and server do not connect directly)
-- FETCH - an API that is easy to fetch resources, such as web requests.
-- Asynch - not at the same time, such as when an API sends a request, the data returned can be sent at a later time. 
-- Request - sending an order for information
-- Response - the information sent back to a request
-- CRUD - Create, Read, Update, Delete - a basic form of persistent data storage([HTML](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/templates/crud/crud.html)) 
+- REST: an API that follows the REST principles. REST principles are that the API requests should look the same, the client and the server are independent, it should not require server-side sessions, resources can be stored in the client or the server, and that there are many layers(client and server do not connect directly)
+- FETCH: an API that is easy to fetch resources, such as web requests.
+- Asynch:  not at the same time, such as when an API sends a request, the data returned can be sent at a later time. 
+- Request: sending an order for information
+- Response: the information sent back to a request
+- CRUD: (Create, Read, Update, Delete) - a basic form of persistent data storage([HTML](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/templates/crud/crud.html)) 
 ```
 def model_tester():
     print("--------------------------")
@@ -164,7 +166,8 @@ def model_tester():
     table = [u1, u2, u3, u4, u5, u6, u7]
 ```
 
-- **Sort:** is to arrange data in an orderly sequence. 
+# Sort
+- is to arrange data in an orderly sequence. 
  
 # Search-(Linear/Binary)
 - - Search is to look for specific data.
