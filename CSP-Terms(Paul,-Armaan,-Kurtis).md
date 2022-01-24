@@ -18,8 +18,26 @@ Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
 <img width="500" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
 
 - **Protocol, TCP/IP, HTTP, GET, POST**
-- - Protocol: 
-- **Blue Prints**
+- - Protocol: a set of rules or procedures for transmitting data between electronic devices, such as computers
+- - TCP/IP: the set of communications protocols used in the Internet and similar computer networks. The current foundational protocols in the suite are the Transmission Control Protocol and the Internet Protocol
+- - HTTP(Hypertext Transfer Protocol):   is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. If an "s" is added this, that means it is secure.
+```https://park-tech.tk```
+- - GET/POST: GET is used to retrieve and request data from a specified resource in a server. Post requests that a web server accept the data enclosed in the body of the request message, most likely for storing it
+- **Blue Prints**: defines a collection of views, templates and static assets. So it is kind of like extending base layouts
+```
+from flask import Flask
+from flask_sqlalchemy import SQLAlchemy
+from flask_migrate import Migrate
+
+app = Flask(__name__)
+dbURI = 'sqlite:///model/myDB.db'
+
+app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
+app.config['SQLALCHEMY_DATABASE_URI'] = dbURI
+app.config['SECRET_KEY'] = 'SECRET_KEY'
+db = SQLAlchemy(app)
+Migrate(app, db)
+```
 - **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements
 <img width="500" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
