@@ -17,8 +17,23 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 <img width="300" src="https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png">
 
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
-- [Example In Google Doc](https://docs.google.com/document/d/1IOIA7SgWdcC6_YzUCY1DNxDR3PaOlYVyw55JH__96GM/edit?usp=sharing)
+```
+def image_data(path=Path("static/assets/"), img_list=None):  # path of static images is defaulted
+    if img_list is None:  # color_dict is defined with defaults
+        img_list = [
+            {'source': "google", 'label': "Pc Setup", 'file': "pcsetup.jpg"},
+            {'source': "google", 'label': "Minecraft Icon", 'file': "minecrafticon.png"},
+            {'source': "iconsdb.com", 'label': "Red square", 'file': "red-square-16.png"},
+            {'source': "iconsdb.com", 'label': "Green square", 'file': "green-square-16.png"},
+            {'source': "iconsdb.com", 'label': "Blue square", 'file': "blue-square-16.jpg"},
+            {'source': "iconsdb.com", 'label': "White square", 'file': "white-square-16.png"},
 
+        ]
+
+    # gather analysis data and meta data for each image, adding attributes to each row in table
+    for img_dict in img_list:
+        file = path / img_dict['file']  # file with path for local access (backend)
+```
 # Computer Network (Parallel & Distributed)
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
