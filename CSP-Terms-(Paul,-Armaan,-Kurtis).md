@@ -15,6 +15,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 - **Lossless Compression:** restored and rebuilt the data in its original form, after decompression
 - **Lossy Compression:** does not restore the data in its original form, after decompression
 <img width="300" src="https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png">
+
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
 - [Example In Google Doc](https://docs.google.com/document/d/1IOIA7SgWdcC6_YzUCY1DNxDR3PaOlYVyw55JH__96GM/edit?usp=sharing)
 
