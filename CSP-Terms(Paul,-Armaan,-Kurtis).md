@@ -21,7 +21,8 @@ Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
 - - TCP/IP: the set of communications protocols used in the Internet and similar computer networks. The current foundational protocols in the suite are the Transmission Control Protocol and the Internet Protocol
 - - HTTP(Hypertext Transfer Protocol):   is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. If an "s" is added this, that means it is secure.
 https://park-tech.tk
-- - GET/POST: GET is used to retrieve and request data from a specified resource in a server. Post requests that a web server accept the data enclosed in the body of the request message, most likely for storing it
+- - GET: is used to retrieve and request data from a specified resource in a server.
+- - POST: requests that a web server accept the data enclosed in the body of the request message, most likely for storing it.
 ```
 @app.route('/paul', methods=['GET', 'POST'])
 ```
@@ -100,6 +101,13 @@ class Users(db.Model):
 
 
 - **Library, Dependencies, Import**
+- Library: A library lets coders use already existing code in collections to make coding easier and more efficient. Coders can also code with confidence. Ex: Flask, Flask_restful and requests are all considered libraries here.
+```
+from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
+from flask_restful import Api, Resource
+import requests
+```
+- Dependecies: A specific function or library required for a part of the code to run properly i.e. getting an error such as "module not found" would be a result in you not having a specific library installed or imported correctly.
 - - Important for structuring your code effectively
 - - Using imports properly will make you more productive, allowing you to reuse code while keeping your projects maintainable.
 ```
@@ -113,7 +121,7 @@ from templates.crud.app_crud import app_crud
 ```
 
 - **Web API,REST, FETCH, Async, Request, Response**
-- - An application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used
+- - An application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used)
 ```
     url = "https://trivia-by-api-ninjas.p.rapidapi.com/v1/trivia"
     querystring = {"category":"sciencenature","limit":"1"}
