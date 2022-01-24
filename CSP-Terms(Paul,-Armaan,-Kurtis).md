@@ -1,22 +1,28 @@
 # Terms with Examples
-- **Binary/Hexadecimal, Bit, Nibble, Byte:** <br>
-Values for each number system: Binary: 0,1 Ex:```101101```;Hexadecimal: 0-9 & A-F; <br>
-Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
+By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
+# Binary/Hexadecimal, Bit, Nibble, Byte
+- Binary: based around a 2 digit system of 0s and 1s that represent data (0,1) Ex: ```101101```
+- Hexadecimal: based around 0-9 and A-F characters representing data
+- Byte: consists of 8 bits, like ```01110100```
+- Bit: unit of data that is made up of binary. Each individual digit above is a bit. (smallest unit of data)
+- Nibble: Half of a byte (4 bits), for example above it would be ```0111``` and ```0100```
 <img width="500" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
 <img width="300" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
 
+# Data Abstraction, Lossless/Lossy Compression, Metadata
 - **Data Abstraction:** the reduction of a particular body of data to a simplified representation of the whole 
 - **Lossless Compression:** restored and rebuilt the data in its original form, after decompression
 - **Lossy Compression:** does not restore the data in its original form, after decompression
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
 <img width="800" src="https://user-images.githubusercontent.com/45216311/150406768-84966b16-627a-4d9f-b5e9-d330d3a85f30.png">
 
+# Computer Network (Parallel & Distributed)
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
 - - Distributed: multiple autonomous computers which seem to the user as a single system.
 <img width="800" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
 
-- **Protocol, TCP/IP, HTTP, GET, POST**
+# Protocol, TCP/IP, HTTP, GET, POST
 - - Protocol: a set of rules or procedures for transmitting data between electronic devices, such as computers
 - - TCP/IP: the set of communications protocols used in the Internet and similar computer networks. The current foundational protocols in the suite are the Transmission Control Protocol and the Internet Protocol
 - - HTTP(Hypertext Transfer Protocol):   is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. If an "s" is added this, that means it is secure.
@@ -53,7 +59,7 @@ app_y2022 = Blueprint('y2022', __name__,
 - **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements. The model is the backend part of the system where the algorithms and procedure are located that take in inputs and produce outputs. The View is the frontend which contains the html file and allows the user to access the controller to put in input and receive outputs.
 <img width="800" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
-- **Code Sequence, Procedures/Functions, Procedural Abstraction**
+# Code Sequence, Procedures/Functions, Procedural Abstraction
 ```
 def create(self):
         try:
@@ -82,7 +88,7 @@ def create(self):
 - - Procedural Abstraction - knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
 <img width="800" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
 
-- **OOP, Class, Attribute, Method, Object:**
+# OOP, Class, Attribute, Method, Object 
 - - OOP - object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
 - - Class - a blueprint that contains smaller things, like functions
 ```
@@ -107,7 +113,7 @@ from flask import Blueprint, render_template, request, url_for, redirect, jsonif
 from flask_restful import Api, Resource
 import requests
 ```
-- Dependecies: A specific function or library required for a part of the code to run properly i.e. getting an error such as "module not found" would be a result in you not having a specific library installed or imported correctly.
+- Dependencies: A specific function or library required for a part of the code to run properly i.e. getting an error such as "module not found" would be a result in you not having a specific library installed or imported correctly.
 - - Important for structuring your code effectively
 - - Using imports properly will make you more productive, allowing you to reuse code while keeping your projects maintainable.
 ```
@@ -120,7 +126,7 @@ from newsapi.newsapi_client import NewsApiClient
 from templates.crud.app_crud import app_crud
 ```
 
-- **Web API,REST, FETCH, Async, Request, Response**
+# Web API, REST, FETCH, Async, Request, Response
 - - An application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used)
 ```
     url = "https://trivia-by-api-ninjas.p.rapidapi.com/v1/trivia"
@@ -160,8 +166,8 @@ def model_tester():
 
 - **Sort:** is to arrange data in an orderly sequence. 
  
-- **Search-Linear/Binary:**
-- - Search is to look for something. 
+# Search-(Linear/Binary)
+- - Search is to look for specific data.
 - - Linear Search is when you go one by one in a line until the item is found. This is effective in small lists.
 <img width="800" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
 
