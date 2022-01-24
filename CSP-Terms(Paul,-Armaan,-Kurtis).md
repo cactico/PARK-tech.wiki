@@ -14,7 +14,7 @@ Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
 - - Distributed: multiple autonomous computers which seem to the user as a single system.
-<img width="500" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
+<img width="800" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
 
 - **Protocol, TCP/IP, HTTP, GET, POST**
 - - Protocol: a set of rules or procedures for transmitting data between electronic devices, such as computers
