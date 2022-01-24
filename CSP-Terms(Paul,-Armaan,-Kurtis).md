@@ -1,6 +1,6 @@
 # Terms with Examples
 By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
-# Binary/Hexadecimal, Bit, Nibble, Byte
+# Binary, Hexadecimal, Bit, Nibble, Byte
 - Binary: based around a 2 digit system of 0s and 1s that represent data (0,1) Ex: ```101101```
 - Hexadecimal: based around 0-9 and A-F characters representing data
 - Byte: consists of 8 bits, like ```01110100```
