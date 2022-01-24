@@ -14,8 +14,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 - **Lossless Compression:** restored and rebuilt the data in its original form, after decompression
 - **Lossy Compression:** does not restore the data in its original form, after decompression
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
-<img width="800" src="https://docs.google.com/document/d/1IOIA7SgWdcC6_YzUCY1DNxDR3PaOlYVyw55JH__96GM/edit?usp=sharing">
-![Example Image](https://docs.google.com/document/d/1IOIA7SgWdcC6_YzUCY1DNxDR3PaOlYVyw55JH__96GM/edit?usp=sharing)
+- [Example In Google Doc](https://docs.google.com/document/d/1IOIA7SgWdcC6_YzUCY1DNxDR3PaOlYVyw55JH__96GM/edit?usp=sharing)
 
 # Computer Network (Parallel & Distributed)
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
