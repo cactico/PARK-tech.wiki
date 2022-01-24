@@ -6,10 +6,9 @@ Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
 <img width="300" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
 
 - **Data Abstraction:** the reduction of a particular body of data to a simplified representation of the whole 
-- **Lossless:** restored and rebuilt the data in its original form, after decompression
+- **Lossless Compression:** restored and rebuilt the data in its original form, after decompression
 - **Lossy Compression:** does not restore the data in its original form, after decompression
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
-<img width="500" src="https://124135-361502-raikfcquaxqncofqfm.stackpathdns.com/asset/img/banners/kb/data-glossary/metadata_v2.png">
 <img width="800" src="https://user-images.githubusercontent.com/45216311/150406768-84966b16-627a-4d9f-b5e9-d330d3a85f30.png">
 
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
