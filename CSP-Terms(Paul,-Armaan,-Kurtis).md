@@ -22,6 +22,9 @@ Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
 - - HTTP(Hypertext Transfer Protocol):   is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. If an "s" is added this, that means it is secure.
 ```https://park-tech.tk```
 - - GET/POST: GET is used to retrieve and request data from a specified resource in a server. Post requests that a web server accept the data enclosed in the body of the request message, most likely for storing it
+```
+@app.route('/paul', methods=['GET', 'POST'])
+```
 - **Blue Prints**: defines a collection of views, templates and static assets. So it is kind of like extending base layouts
 ```
 from flask import Flask
