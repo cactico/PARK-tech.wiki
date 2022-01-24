@@ -11,6 +11,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 
 # Data Abstraction, Lossless/Lossy Compression, Metadata
 - **Data Abstraction:** the reduction of a particular body of data to a simplified representation of the whole 
+- Example Code: ```background: var(--clr-switch);```
 - **Lossless Compression:** restored and rebuilt the data in its original form, after decompression
 - **Lossy Compression:** does not restore the data in its original form, after decompression
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
