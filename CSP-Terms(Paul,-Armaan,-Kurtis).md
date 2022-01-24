@@ -114,8 +114,12 @@ from templates.crud.app_crud import app_crud
     print(output)
     return render_template("profiles/kurtis.html", question=output)
 ```
-
-- CRUD ([HTML](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/templates/crud/crud.html))
+- REST - an API that follows the REST principles. REST principles are that the API requests should look the same, the client and the server are independent, it should not require server-side sessions, resources can be stored in the client or the server, and that there are many layers(client and server do not connect directly)
+- FETCH - an API that is easy to fetch resources, such as web requests.
+- Asynch - not at the same time, such as when an API sends a request, the data returned can be sent at a later time. 
+- Request - sending an order for information
+- Response - the information sent back to a request
+- CRUD - Create, Read, Update, Delete - a basic form of persistent data storage([HTML](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/templates/crud/crud.html)) 
 ```
 def model_tester():
     print("--------------------------")
