@@ -20,7 +20,7 @@ Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
 - - Protocol: a set of rules or procedures for transmitting data between electronic devices, such as computers
 - - TCP/IP: the set of communications protocols used in the Internet and similar computer networks. The current foundational protocols in the suite are the Transmission Control Protocol and the Internet Protocol
 - - HTTP(Hypertext Transfer Protocol):   is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. If an "s" is added this, that means it is secure.
-(https://park-tech.tk)[https://park-tech.tk]
+https://park-tech.tk
 - - GET/POST: GET is used to retrieve and request data from a specified resource in a server. Post requests that a web server accept the data enclosed in the body of the request message, most likely for storing it
 ```
 @app.route('/paul', methods=['GET', 'POST'])
