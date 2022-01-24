@@ -1,11 +1,11 @@
 # Terms with Examples
 By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 # Binary, Hexadecimal, Bit, Nibble, Byte
-- Binary: based around a 2 digit system of 0s and 1s that represent data (0,1) Ex: ```101101```
-- Hexadecimal: based around 0-9 and A-F characters representing data
-- Bit: unit of data that is made up of binary. Each individual digit is a bit. (smallest unit of data)
-- Byte: consists of 8 bits, like ```01110100```
-- Nibble: Half of a byte (4 bits), for example above it would be ```0111``` and ```0100```
+- **Binary:** based around a 2 digit system of 0s and 1s that represent data (0,1) Ex: ```101101```
+- **Hexadecimal:** based around 0-9 and A-F characters representing data
+- **Bit:** unit of data that is made up of binary. Each individual digit is a bit. (smallest unit of data)
+- **Byte:** consists of 8 bits, like ```01110100```
+- **Nibble:** Half of a byte (4 bits), for example above it would be ```0111``` and ```0100```
 <img width="500" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
 <img width="300" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
 
@@ -24,16 +24,16 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 <img width="800" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
 
 # Protocol, TCP/IP, HTTP, GET, POST
-- - Protocol: a set of rules or procedures for transmitting data between electronic devices, such as computers
-- - TCP/IP: the set of communications protocols used in the Internet and similar computer networks. The current foundational protocols in the suite are the Transmission Control Protocol and the Internet Protocol
-- - HTTP(Hypertext Transfer Protocol):   is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. If an "s" is added this, that means it is secure.
+- **Protocol:** a set of rules or procedures for transmitting data between electronic devices, such as computers
+- **TCP/IP:** the set of communications protocols used in the Internet and similar computer networks. The current foundational protocols in the suite are the Transmission Control Protocol and the Internet Protocol
+- **HTTP(Hypertext Transfer Protocol):** is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. If an "s" is added this, that means it is secure.
 https://park-tech.tk
-- - GET: is used to retrieve and request data from a specified resource in a server.
-- - POST: requests that a web server accept the data enclosed in the body of the request message, most likely for storing it.
+- **GET:** is used to retrieve and request data from a specified resource in a server.
+- **POST:** requests that a web server accept the data enclosed in the body of the request message, most likely for storing it.
 ```
 @app.route('/paul', methods=['GET', 'POST'])
 ```
-#Blueprints
+# Blueprints
 - defines a collection of views, templates and static assets. It also rewrites the overall application or website. Similar to extending base.layouts.
 ```
 from flask import Flask
@@ -86,14 +86,14 @@ def create(self):
             "query": "by_alc"  # This is for fun, a little watermark
         }
 ```
-- - Code sequence - a set of instructions (Example: [1](https://github.com/MadCacti/PARK-tech/blob/main/main.py))
-- - Procedures/Functions - a small portion of the code that does a specific task (Example: [crud.py](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/app_crud.py))
-- - Procedural Abstraction - knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
+- **Code sequence:** a set of instructions (Example: [1](https://github.com/MadCacti/PARK-tech/blob/main/main.py))
+- **Procedures/Functions:** a small portion of the code that does a specific task (Example: [crud.py](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/app_crud.py))
+- **Procedural Abstraction:** knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
 <img width="800" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
 
 # OOP, Class, Attribute, Method, Object 
-- - OOP: object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
-- - Class: a blueprint that contains smaller things, like functions
+- **OOP:** object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
+- **Class:** a blueprint that contains smaller things, like functions
 ```
 class Users(db.Model):
     # define the Users schema
@@ -103,20 +103,20 @@ class Users(db.Model):
     password = db.Column(db.String(255), unique=False, nullable=False)
     phone = db.Column(db.String(255), unique=False, nullable=False)
 ```
-- - Attribute: the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
-- - Method: a part of a class, a function inside of a class
-- - Object: the variable inside of a class
+- **Attribute:** the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
+- **Method:** a part of a class, a function inside of a class
+- **Object:** the variable inside of a class
 <img width="800" src="https://miro.medium.com/max/1400/1*6CY-uc5qaR9bLPRu104luQ.png">
 
 
 # Library, Dependencies, Import
-- Library: A library lets coders use already existing code in collections to make coding easier and more efficient. Coders can also code with confidence. Ex: Flask, Flask_restful and requests are all considered libraries here.
+- **Library:** A library lets coders use already existing code in collections to make coding easier and more efficient. Coders can also code with confidence. Ex: Flask, Flask_restful and requests are all considered libraries here.
 ```
 from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
 from flask_restful import Api, Resource
 import requests
 ```
-- Dependencies: A specific function or library required for a part of the code to run properly i.e. getting an error such as "module not found" would be a result in you not having a specific library installed or imported correctly.
+- **Dependencies:** A specific function or library required for a part of the code to run properly i.e. getting an error such as "module not found" would be a result in you not having a specific library installed or imported correctly.
 - - Important for structuring your code effectively
 - - Using imports properly will make you more productive, allowing you to reuse code while keeping your projects maintainable.
 ```
@@ -143,12 +143,12 @@ from templates.crud.app_crud import app_crud
     print(output)
     return render_template("profiles/kurtis.html", question=output)
 ```
-- REST: an API that follows the REST principles. REST principles are that the API requests should look the same, the client and the server are independent, it should not require server-side sessions, resources can be stored in the client or the server, and that there are many layers(client and server do not connect directly)
-- FETCH: an API that is easy to fetch resources, such as web requests.
-- Asynch:  not at the same time, such as when an API sends a request, the data returned can be sent at a later time. 
-- Request: sending an order for information
-- Response: the information sent back to a request
-- CRUD: (Create, Read, Update, Delete) - a basic form of persistent data storage([HTML](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/templates/crud/crud.html)) 
+- **REST:** an API that follows the REST principles. REST principles are that the API requests should look the same, the client and the server are independent, it should not require server-side sessions, resources can be stored in the client or the server, and that there are many layers(client and server do not connect directly)
+- **FETCH:** an API that is easy to fetch resources, such as web requests.
+- **Asynch:**  not at the same time, such as when an API sends a request, the data returned can be sent at a later time. 
+- **Request:** sending an order for information
+- **Response:** the information sent back to a request
+- **CRUD: (Create, Read, Update, Delete)** - a basic form of persistent data storage([HTML](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/templates/crud/crud.html)) 
 ```
 def model_tester():
     print("--------------------------")
@@ -173,8 +173,8 @@ def model_tester():
 
  
 # Search-(Linear/Binary)
-- - Search is to look for specific data.
-- - Linear Search is when you go one by one in a line until the item is found. This is effective in small lists.
+- **Search:** is to look for specific data.
+- **Linear Search:** is when you go one by one in a line until the item is found. This is effective in small lists.
 <img width="800" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
 
 ```
@@ -193,5 +193,5 @@ def is_palindrome(self):
                 return
         self._is_a_palindrom
 ```
-- - Binary Search is first sorting the list, then splitting it in half, and then choosing one half. If the value is too low or too high for that half, move onto the other half, and split that one up. As you keep dividing the list, eventually you will find your target.
+- **Binary Search:** is first sorting the list, then splitting it in half, and then choosing one half. If the value is too low or too high for that half, move onto the other half, and split that one up. As you keep dividing the list, eventually you will find your target.
 <img width="800" src="https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png">
