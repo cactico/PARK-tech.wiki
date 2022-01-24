@@ -49,7 +49,7 @@ app_y2022 = Blueprint('y2022', __name__,
                       template_folder='templates',
                       static_folder='static', static_url_path='/static/assets')
 ```
-- **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements
+- **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements. The model is the backend part of the system where the algorithms and procedure are located that take in inputs and produce outputs. The View is the frontend which contains the html file and allows the user to access the controller to put in input and receive outputs.
 <img width="500" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
 - **Code Sequence, Procedures/Functions, Procedural Abstraction**
