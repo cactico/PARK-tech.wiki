@@ -50,7 +50,7 @@ app_y2022 = Blueprint('y2022', __name__,
                       static_folder='static', static_url_path='/static/assets')
 ```
 - **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements. The model is the backend part of the system where the algorithms and procedure are located that take in inputs and produce outputs. The View is the frontend which contains the html file and allows the user to access the controller to put in input and receive outputs.
-<img width="500" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
+<img width="800" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
 - **Code Sequence, Procedures/Functions, Procedural Abstraction**
 ```
@@ -79,7 +79,7 @@ def create(self):
 - - Code sequence - a set of instructions (Example: [1](https://github.com/MadCacti/PARK-tech/blob/main/main.py))
 - - Procedures/Functions - a small portion of the code that does a specific task (Example: [crud.py](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/app_crud.py))
 - - Procedural Abstraction - knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
-<img width="500" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
+<img width="800" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
 
 - **OOP, Class, Attribute, Method, Object:**
 - - OOP - object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
@@ -96,7 +96,7 @@ class Users(db.Model):
 - - Attribute - the characteristic of a file (example: a file can be read only{you cannot edit it, but you can view} or read and write {you can edit and read it})
 - - Method - a part of a class, a function inside of a class
 - - Object - the variable inside of a class
-<img width="500" src="https://miro.medium.com/max/1400/1*6CY-uc5qaR9bLPRu104luQ.png">
+<img width="800" src="https://miro.medium.com/max/1400/1*6CY-uc5qaR9bLPRu104luQ.png">
 
 
 - **Library, Dependencies, Import**
@@ -155,7 +155,7 @@ def model_tester():
 - **Search-Linear/Binary:**
 - - Search is to look for something. 
 - - Linear Search is when you go one by one in a line until the item is found. This is effective in small lists.
-<img width="500" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
+<img width="800" src="https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png">
 
 ```
 def is_palindrome(self):
@@ -174,4 +174,4 @@ def is_palindrome(self):
         self._is_a_palindrom
 ```
 - - Binary Search is first sorting the list, then splitting it in half, and then choosing one half. If the value is too low or too high for that half, move onto the other half, and split that one up. As you keep dividing the list, eventually you will find your target.
-<img width="500" src="https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png">
+<img width="800" src="https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png">
