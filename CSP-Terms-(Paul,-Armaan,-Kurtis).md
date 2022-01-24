@@ -23,9 +23,6 @@ def image_data(path=Path("static/assets/"), img_list=None):  # path of static im
         img_list = [
             {'source': "google", 'label': "Pc Setup", 'file': "pcsetup.jpg"},
             {'source': "google", 'label': "Minecraft Icon", 'file': "minecrafticon.png"},
-            {'source': "iconsdb.com", 'label': "Red square", 'file': "red-square-16.png"},
-            {'source': "iconsdb.com", 'label': "Green square", 'file': "green-square-16.png"},
-            {'source': "iconsdb.com", 'label': "Blue square", 'file': "blue-square-16.jpg"},
             {'source': "iconsdb.com", 'label': "White square", 'file': "white-square-16.png"},
 
         ]
