@@ -169,6 +169,8 @@ def model_tester():
 
 # Sort
 - is to arrange data in an orderly sequence. 
+<img width="800" src="https://camo.githubusercontent.com/b9056daff2d0af435afd9c7ecefa56b99946297cbc6f7ae94385c0d4f9b69779/68747470733a2f2f7777772e6d7963706c75732e636f6d2f6d7963706c75732f77702d636f6e74656e742f75706c6f6164732f323030382f30392f736f7274696e672d616c676f726974686d732e6a7067">
+
  
 # Search-(Linear/Binary)
 - - Search is to look for specific data.
