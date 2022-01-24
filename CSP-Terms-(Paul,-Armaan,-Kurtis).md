@@ -14,6 +14,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 - Example Code of Data Abstraction: ```background: var(--clr-switch);```
 - **Lossless Compression:** restored and rebuilt the data in its original form, after decompression
 - **Lossy Compression:** does not restore the data in its original form, after decompression
+<img width="300" src="https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png">
 - **Metadata:** data that provides information about other data, but not the content of the data, such as the text of a message or the image itself
 - [Example In Google Doc](https://docs.google.com/document/d/1IOIA7SgWdcC6_YzUCY1DNxDR3PaOlYVyw55JH__96GM/edit?usp=sharing)
 
@@ -21,7 +22,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 - **Computer Network:** A set of computers sharing resources located on or provided by network nodes
 - - Parallel: multiple processors perform multiple tasks assigned to them simultaneously. 
 - - Distributed: multiple autonomous computers which seem to the user as a single system.
-<img width="800" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
+<img width="400" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
 
 # Protocol, TCP/IP, HTTP, GET, POST
 - **Protocol:** a set of rules or procedures for transmitting data between electronic devices, such as computers
