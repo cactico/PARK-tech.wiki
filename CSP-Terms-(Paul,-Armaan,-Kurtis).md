@@ -40,6 +40,8 @@ def image_data(path=Path("static/assets/"), img_list=None):  # path of static im
 # Protocol, TCP/IP, HTTP, GET, POST
 - **Protocol:** a set of rules or procedures for transmitting data between electronic devices, such as computers
 - **TCP/IP:** the set of communications protocols used in the Internet and similar computer networks. The current foundational protocols in the suite are the Transmission Control Protocol and the Internet Protocol
+<img width="400" src="http://asfas-e-portfolio.weebly.com/uploads/4/5/0/1/45011991/5149521_orig.jpg">
+
 - **HTTP(Hypertext Transfer Protocol):** is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. If an "s" is added this, that means it is secure.
 https://park-tech.tk
 - **GET:** is used to retrieve and request data from a specified resource in a server.
