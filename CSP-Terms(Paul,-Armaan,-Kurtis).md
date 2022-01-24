@@ -1,5 +1,7 @@
 # Terms with Examples
-- **Binary/Hexadecimal, Bit, Nibble, Byte:**  Values for each number system: Binary: 0,1 Hexadecimal: 0-9 & A-F; Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
+- **Binary/Hexadecimal, Bit, Nibble, Byte:** <br>
+Values for each number system: Binary: 0,1 Hexadecimal: 0-9 & A-F; <br>
+Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
 <img width="500" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
 <img width="300" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
 
@@ -16,6 +18,7 @@
 <img width="500" src="https://static.packt-cdn.com/products/9781787126992/graphics/Insert-Image_01_01.png">
 
 - **Protocol, TCP/IP, HTTP, GET, POST**
+- - Protocol: 
 - **Blue Prints**
 - **MVC (Model View Controller):** used for developing user interfaces that divide the related program logic into three interconnected elements
 <img width="500" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
