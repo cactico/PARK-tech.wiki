@@ -1,6 +1,6 @@
 # Terms with Examples
 - **Binary/Hexadecimal, Bit, Nibble, Byte:** <br>
-Values for each number system: Binary: 0,1 Hexadecimal: 0-9 & A-F; <br>
+Values for each number system: Binary: 0,1 Ex:```101101```;Hexadecimal: 0-9 & A-F; <br>
 Bit: smallest unit of data; Nibble: 1/2 a byte; Byte: 8 Bits Data,
 <img width="500" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
 <img width="300" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
