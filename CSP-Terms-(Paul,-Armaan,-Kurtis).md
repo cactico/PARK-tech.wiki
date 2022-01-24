@@ -109,7 +109,9 @@ def create(self):
 
 # OOP, Class, Attribute, Method, Object 
 - **OOP:** object oriented programming, Programming that involves classes, which is a blueprint that contains more specific things, like functions. OOP splits the program into many smaller functions
-- **Class:** a blueprint that contains smaller things, like functions
+- **Class:** a blueprint that contains smaller things, like functions 
+- - Ex. 1 ```<div class="maincontainer">```
+- - Ex. 2 
 ```
 class Users(db.Model):
     # define the Users schema
