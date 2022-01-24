@@ -32,7 +32,7 @@ https://park-tech.tk
 ```
 @app.route('/paul', methods=['GET', 'POST'])
 ```
-- **Blue Prints**: defines a collection of views, templates and static assets. It also rewrites the overall application or website. Similar to extending base.layouts.
+- **Blueprints**: defines a collection of views, templates and static assets. It also rewrites the overall application or website. Similar to extending base.layouts.
 ```
 from flask import Flask
 from flask_sqlalchemy import SQLAlchemy
