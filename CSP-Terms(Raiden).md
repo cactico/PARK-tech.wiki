@@ -34,9 +34,11 @@ A protocol that lets us view and uploads web pages and files on the Web
 
 ## Parallel Computing (Katie)
 Breaking a task into smaller parts by using several processors(on one computer) or computers all working on the same task, similar to distributed computing but includes processors
+<img width="400" alt="paeaea" src="https://user-images.githubusercontent.com/45216311/150861572-29f96b75-3208-427d-911d-ae7ef1139bff.PNG">
 
 ## Distributed Computing (Katie)
 Similar to parallel computing, but only uses several computers.
+<img width="310" alt="distisr" src="https://user-images.githubusercontent.com/45216311/150861742-a65d04c0-961c-4b57-916f-32cbd7369c7e.PNG">
 
 ## Computer Network (Katie)
 Interconnected computer networks that can exchange data and share resources with each other. 
