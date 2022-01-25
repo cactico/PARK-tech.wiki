@@ -50,22 +50,7 @@ https://park-tech.tk
 @app.route('/paul', methods=['GET', 'POST'])
 ```
 # Blueprints
-- defines a collection of views, templates and static assets. It also rewrites the overall application or website. Similar to extending base.layouts.
-```
-from flask import Flask
-from flask_sqlalchemy import SQLAlchemy
-from flask_migrate import Migrate
-
-app = Flask(__name__)
-dbURI = 'sqlite:///model/myDB.db'
-
-app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
-app.config['SQLALCHEMY_DATABASE_URI'] = dbURI
-app.config['SECRET_KEY'] = 'SECRET_KEY'
-db = SQLAlchemy(app)
-Migrate(app, db)
-```
-Init.py
+- A blueprint defines a collection of views, templates and static assets. It also rewrites the overall application or website. It is a way for you to organize your flask application into smaller and re-usable application.  Similar to extending base.layouts.
 ```
 from flask import Blueprint, render_template
 
@@ -76,7 +61,7 @@ app_y2022 = Blueprint('y2022', __name__,
 ```
 # MVC (Model View Controller)
 - used for developing user interfaces that divide the related program logic into three interconnected elements. The model is the backend part of the system where the algorithms and procedure are located that take in inputs and produce outputs. The View is the frontend which contains the html file and allows the user to access the controller to put in input and receive outputs.
-<img width="800" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
+<img width="400" src="https://cdn.educba.com/academy/wp-content/uploads/2019/04/what-is-mvc-design-pattern.jpg">
 
 # Code Sequence, Procedures/Functions, Procedural Abstraction
 ```
