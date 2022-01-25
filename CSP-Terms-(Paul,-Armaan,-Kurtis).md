@@ -1,11 +1,11 @@
 # Terms with Examples
 By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 # Binary, Hexadecimal, Bit, Nibble, Byte
-- **Binary:** based around a 2 digit system of 0s and 1s that represent data (0,1) Ex: ```101101```
+- **Binary:** based around a 2 digit system of 0s and 1s that represent data (0,1) Ex: ```0100101```
 - **Hexadecimal:** based around 0-9 and A-F characters representing data
 - **Bit:** unit of data that is made up of binary. Each individual digit is a bit. (smallest unit of data)
 - **Byte:** consists of 8 bits, like ```01110100```
-- **Nibble:** Half of a byte (4 bits), for example above it would be ```0111``` and ```0100```
+- **Nibble:** Half of a byte (4 bits), for example above it would be ```1100``` and ```0010```
 <img width="500" src="https://circuitglobe.com/wp-content/uploads/2016/09/block-diagram-of-number-system-1.jpg">
 <img width="300" src="https://d1whtlypfis84e.cloudfront.net/guides/wp-content/uploads/2018/04/02101644/bits.png">
 
