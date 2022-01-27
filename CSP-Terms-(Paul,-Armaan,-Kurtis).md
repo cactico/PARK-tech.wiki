@@ -2,17 +2,17 @@
 By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 # Tabel Of Contents
 - ## [Binary, Hexadecimal, Bit, Nibble, Byte](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#binary-hexadecimal-bit-nibble-byte)
-- ## [Data Abstraction, Lossless/Lossy Compression, Metadata]()
-- ## [Computer Network (Parallel & Distributed)]()
-- ## [Protocol, TCP/IP, HTTP, GET, POST]()
-- ## [Blueprints]()
-- ## [MVC (Model View Controller)]()
-- ## [Code Sequence, Procedures/Functions, Procedural Abstraction]()
-- ## [OOP, Class, Attribute, Method, Object]() 
-- ## [Library, Dependencies, Import]()
-- ## [Web API, REST, FETCH, Async, Request, Response]()
-- ## [Sort]() 
-- ## [Search-(Linear/Binary)]()
+- ## [Data Abstraction, Lossless/Lossy Compression, Metadata](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#data-abstraction-losslesslossy-compression-metadata-1)
+- ## [Computer Network (Parallel & Distributed)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#computer-network-parallel--distributed-1)
+- ## [Protocol, TCP/IP, HTTP, GET, POST](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#protocol-tcpip-http-get-post-1)
+- ## [Blueprints](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#blueprints-1)
+- ## [MVC (Model View Controller)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#mvc-model-view-controller-1)
+- ## [Code Sequence, Procedures/Functions, Procedural Abstraction](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#code-sequence-proceduresfunctions-procedural-abstraction-1)
+- ## [OOP, Class, Attribute, Method, Object](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#oop-class-attribute-method-object-1) 
+- ## [Library, Dependencies, Import](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#library-dependencies-import-1)
+- ## [Web API, REST, FETCH, Async, Request, Response](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#web-api-rest-fetch-async-request-response-1)
+- ## [Sort](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#sort-1) 
+- ## [Search-(Linear/Binary)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#search-linearbinary-1)
 
 # Binary, Hexadecimal, Bit, Nibble, Byte
 - **Binary:** based around a 2 digit system of 0s and 1s that represent data (0,1) Ex: ```0100101```
