@@ -3,7 +3,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 # Tabel Of Contents
 - ## [Binary, Hexadecimal, Bit, Nibble, Byte](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#binary-hexadecimal-bit-nibble-byte-1)
 - ## [Data Abstraction, Lossless/Lossy Compression, Metadata](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#data-abstraction-losslesslossy-compression-metadata-1)
-- ## [Computer Network (Parallel & Distributed)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#computer-network-parallel--distributed-1)
+- ## [Computer Network (Parallel & Distributed)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#computer-network-parallel--distributed-1)
 - ## [Protocol, TCP/IP, HTTP, GET, POST](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#protocol-tcpip-http-get-post-1)
 - ## [Blueprints](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#blueprints-1)
 - ## [MVC (Model View Controller)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#mvc-model-view-controller-1)
