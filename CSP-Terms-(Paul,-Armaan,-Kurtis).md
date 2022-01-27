@@ -5,7 +5,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 - ## [Data Abstraction, Lossless/Lossy Compression, Metadata](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#data-abstraction-losslesslossy-compression-metadata-1)
 - ## [Computer Network (Parallel & Distributed)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#computer-network-parallel--distributed-1)
 - ## [Protocol, TCP/IP, HTTP, GET, POST](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#protocol-tcpip-http-get-post-1)
-- ## [Blueprints](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul-Armaan-Kurtis)#blueprints-1)
+- ## [Blueprints]()
 - ## [MVC (Model View Controller)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#mvc-model-view-controller-1)
 - ## [Code Sequence, Procedures/Functions, Procedural Abstraction](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#code-sequence-proceduresfunctions-procedural-abstraction-1)
 - ## [OOP, Class, Attribute, Method, Object](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#oop-class-attribute-method-object-1) 
