@@ -1,7 +1,7 @@
 # CSP Terms
 By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 # Tabel Of Contents
-- ## [Binary, Hexadecimal, Bit, Nibble, Byte](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_#binary-hexadecimal-bit-nibble-byte)
+- ## [Binary, Hexadecimal, Bit, Nibble, Byte](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#binary-hexadecimal-bit-nibble-byte)
 - ## [Data Abstraction, Lossless/Lossy Compression, Metadata](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#data-abstraction-losslesslossy-compression-metadata-1)
 - ## [Computer Network (Parallel & Distributed)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#computer-network-parallel--distributed-1)
 - ## [Protocol, TCP/IP, HTTP, GET, POST](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#protocol-tcpip-http-get-post-1)
