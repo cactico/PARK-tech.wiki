@@ -147,6 +147,8 @@ from templates.crud.app_crud import app_crud
 ```
 
 # Web API, REST, FETCH, Async, Request, Response
+<img width="800" src="https://miro.medium.com/max/1189/1*2ButIBBk8OBypIt8eLyyvw.png">
+
 - Web API: An application programming interface for either a web server or a web browser. It is a web development concept, usually limited to a web application's client-side (including any web frameworks being used)
 ```
     url = "https://trivia-by-api-ninjas.p.rapidapi.com/v1/trivia"
