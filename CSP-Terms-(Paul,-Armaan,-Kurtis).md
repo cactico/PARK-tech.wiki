@@ -57,7 +57,7 @@ def image_data(path=Path("static/assets/"), img_list=None):  # path of static im
 <img width="400" src="http://asfas-e-portfolio.weebly.com/uploads/4/5/0/1/45011991/5149521_orig.jpg">
 
 - **HTTP(Hypertext Transfer Protocol):** is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes. If an "s" is added this, that means it is secure.
-https://park-tech.tk
+https://parktech.tk
 - **GET:** is used to retrieve and request data from a specified resource in a server.
 - **POST:** requests that a web server accept the data enclosed in the body of the request message, most likely for storing it.
 ```
