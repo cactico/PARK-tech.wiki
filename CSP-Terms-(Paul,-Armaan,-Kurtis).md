@@ -11,7 +11,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 - ## [OOP, Class, Attribute, Method, Object](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#oop-class-attribute-method-object-1) 
 - ## [Library, Dependencies, Import](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#library-dependencies-import-1)
 - ## [Web API, REST, FETCH, Async, Request, Response](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#web-api-rest-fetch-async-request-response-1)
-- ## [Sort](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#sort-1) 
+- ## [Sort](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#sort-1) 
 - ## [Search-(Linear/Binary)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#search-linearbinary-1)
 
 # Binary, Hexadecimal, Bit, Nibble, Byte
