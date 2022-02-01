@@ -12,7 +12,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 - ## [Library, Dependencies, Import](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#library-dependencies-import-1)
 - ## [Web API, REST, FETCH, Async, Request, Response](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#web-api-rest-fetch-async-request-response-1)
 - ## [Sort](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#sort-1) 
-- ## [Search-(Linear/Binary)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#search-linearbinary-1)
+- ## [Search-(Linear/Binary)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#search-linearbinary-1)
 
 # Binary, Hexadecimal, Bit, Nibble, Byte
 - **Binary:** based around a 2 digit system of 0s and 1s that represent data (0,1) Ex: ```0100101```
