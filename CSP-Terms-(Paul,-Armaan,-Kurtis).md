@@ -7,7 +7,7 @@ By: Paul DiPasquale, Kurtis Kwan, Armaan Shamsaasef
 - ## [Protocol, TCP/IP, HTTP, GET, POST](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#protocol-tcpip-http-get-post-1)
 - ## [Blueprints](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#blueprints-1)
 - ## [MVC (Model View Controller)](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#mvc-model-view-controller-1)
-- ## [Code Sequence, Procedures/Functions, Procedural Abstraction](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-%28Paul%2C-Armaan%2C-Kurtis%29/_edit#code-sequence-proceduresfunctions-procedural-abstraction-1)
+- ## [Code Sequence, Procedures/Functions, Procedural Abstraction](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#code-sequence-proceduresfunctions-procedural-abstraction-1)
 - ## [OOP, Class, Attribute, Method, Object](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#oop-class-attribute-method-object-1) 
 - ## [Library, Dependencies, Import](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#library-dependencies-import-1)
 - ## [Web API, REST, FETCH, Async, Request, Response](https://github.com/MadCacti/PARK-tech/wiki/CSP-Terms-(Paul,-Armaan,-Kurtis)#web-api-rest-fetch-async-request-response-1)
