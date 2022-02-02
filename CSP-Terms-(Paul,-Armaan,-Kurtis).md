@@ -102,6 +102,13 @@ def create(self):
         }
 ```
 - **Code sequence:** a set of instructions (Example: [1](https://github.com/MadCacti/PARK-tech/blob/main/main.py))
+```
+sum = 0
+x = 2
+y = 4
+sum = x + y
+display(sum)
+```
 - **Procedures/Functions:** a small portion of the code that does a specific task (Example: [crud.py](https://github.com/MadCacti/PARK-tech/blob/main/templates/crud/app_crud.py))
 - **Procedural Abstraction:** knowing what a procedure does, but not how it accomplishes its task (Example: pushing code up to the github)
 <img width="800" src="http://www.mhhe.com/engcs/compsci/pressman/graphics/Pressman5sepa/ch13/slideshows/img008.gif">
