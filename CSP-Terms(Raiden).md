@@ -119,31 +119,21 @@ def api_translator():
 ```
 
 ## Blueprints (Raiden)
-In terms of how it goes with Flask, a Blueprint is similar to the {% extends ____.html %} but at a much greater degree in a sense that it will rewrite the overall application or website that exists depending on the blueprint. For instance in both init.py(initialization python files) for the nighthawk_csp website,  it imports and utilizes Blueprints to change the directory to use as its static, template, and main folder.
-2021’s init.py:
+A Blueprint is a way to organize app routes in python with Flask. It moves certain routes to different files and changes its static, template, and main folder. For example, a folder named `blueprints` can contain files which hold the contents of the blueprint itself.
+
+<img width="493" alt="proilse" src="https://user-images.githubusercontent.com/45216311/152230580-ac9eef21-9b2d-4efb-b1a0-bb09fca9193a.PNG">
+
+<img width="413" alt="ratings" src="https://user-images.githubusercontent.com/45216311/152230949-a672a149-8758-4f59-abf7-58482b9e1b7d.PNG">
+
+meanwhile in the main.py folder the Blueprints are applied into the central python file as so:
 ```
-from flask import Blueprint, render_template
+from blueprints.profiles import profiles
+from blueprints.ratings import ratings
 
-y2021_bp = Blueprint('y2021_repos', __name__,
-                     url_prefix='/y2021',
-                     template_folder='templates',
-                     static_folder='static', static_url_path='/static/assets')
-
-
-@y2021_bp.route('/repos')
-def repos():
-    return render_template("course/repos.html")
+app.register_blueprint(profiles)
+app.register_blueprint(ratings)
 ```
 
-2022’s init.py:
-```
-from flask import Blueprint, render_template
-
-app_y2022 = Blueprint('y2022', __name__,
-                      url_prefix='/y2022',
-                      template_folder='templates',
-                      static_folder='static', static_url_path='/static/assets')
-```
  
 ## MVC (Aadya)
 Model-View-Control, a design approach/pattern. The model represents the backend, javascript, or python function handling the data. The View part is mainly the HTML, which takes in the input. The Control sends the input value to the backend and returns the output. 
