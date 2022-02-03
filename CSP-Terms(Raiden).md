@@ -7,8 +7,12 @@
 - **Bit:** unit of data that is made up of binary. Each individual digit above is a bit.
 - **Nibble:** Half of a byte (4 bits), for example above it would be `0111` and `0100`
 
+![](https://circuitglobe.com/wp-content/uploads/2016/09/hexadecimal-to-binary-conversion-examples-3.jpg)
+
 ## Data, Data Abstraction (Aadya)
 Reduces complexity, hides unnecessary details and helps us focus on the main idea.
+
+![](https://sqlmentalist.files.wordpress.com/2011/12/image6.png)
 
 # Lossless/Lossy Compression 
 ## Lossless compression (Aadya)
@@ -16,6 +20,8 @@ Reduces the number of bits stored or transmitted while guaranteeing complete rec
 
 ## Lossy compression (Aadya)
 Significantly reduces the number of bits stored or transmitted, only allowing for the reconstruction of the most important details. 
+
+![](https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png)
 
 ## Metadata (Katie)
 Data, or background information about certain data. 
@@ -262,6 +268,8 @@ The model.py file is the backend definition, which means defining table class an
 
 ## Sort (Katie)
 Sorting helps organize a list or set of items in a specific order. Efficient sorting is important for optimizing the efficiency of other algorithms that require data to be organized.
+
+![](https://www.displayr.com/wp-content/uploads/2018/05/data-sorting-example.png)
 
 ## Search-Linear/Binary (Katie)
 Binary Search works by identifying a middle number and splitting the list of numbers into 2 bounds. It repeatedly continues this pattern until the desired number is found. 
