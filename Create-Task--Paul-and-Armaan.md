@@ -1,8 +1,10 @@
-# Description: 
-- Create an App with all types of Book Reading Games
---Run a loop for selecting different Games
---User can choose to comment on the game
---Social Media links for sharing Books 
---Feedback Option
---Can play against one person or the computer
---User can have favorite Book games that will show up first of the list
+# WishLIST
+## Description: 
+- Create a list of books
+- Run loop for selecting different books
+- Select books out of a list and display for user
+- If user likes it (click button): display book
+- Feedback Option (Comment, Share, Like)
+- Run through about 5 of the best books of choice
+- User has a list of book that they like
+
