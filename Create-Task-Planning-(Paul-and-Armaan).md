@@ -1,10 +1,9 @@
 # WishLIST
-## Description: 
-- Create a list of books
-- Run loop for selecting different books
-- Select books out of a list and display for user
-- If user likes it (click button): display book
-- Feedback Option (Comment, Share, Like)
-- Run through about 5 of the best books of choice
-- User has a list of book that they like
-
+hey whats up
+## Create Task Requirements:
+- [x] Instructions for input:
+- [x] Use of at least 1 list:
+- [x] At least 1 procedure:
+- [x] An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure:
+- [x] Calls to your student-developed procedure:
+- [x] Instructions for output (tactile, audible, visual, or textual) based on input program functionality:
