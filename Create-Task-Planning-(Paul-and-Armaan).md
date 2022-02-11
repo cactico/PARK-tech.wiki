@@ -1,4 +1,4 @@
-# WishLIST - Paul
+# WishLIST - Paul and Armaan
 This Create Task Idea will allow the user to add books to a Wishlist by being prompted with different books and choosing which ones they like. By the end, they will have a list of the books they chose.
 ## Create Task Requirements:
 - [x] Instructions for input: User will be able to decide whether they decide to add a book to their wishlist. There will multiple inputs for the user to pick from different book options
