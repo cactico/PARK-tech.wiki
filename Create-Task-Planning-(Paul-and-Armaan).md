@@ -7,3 +7,36 @@ This Create Task Idea will allow the user to add books to a Wishlist by being pr
 - [x] An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure: The function runs through a loop that adds questions to a list and shuffles them. There will be different parts to this and only certain action will occur when  specific conditions are met. Ex: If the user likes the book, the function will add it to a list.
 - [x] Calls to your student-developed procedure: the "next" button will switch to different question and allow the user to decide on the next book they want to add
 - [x] Instructions for output (tactile, audible, visual, or textual) based on input program functionality: The output will be a textual list of books that the user created
+
+## Answers to Written Response
+
+Part A:
+Part of Part | Question | Answer | 
+--- | -------- | --------- |
+I | Describe the overall purpose of the program | |
+II | Describe what part of the program is being shown in the video |  |
+III | Describes the input and output of the program demonstrated in the video |  |
+
+Part B:
+Part of Part | Question | Answer | 
+--- | -------- | --------- |
+I | The first program code segment must show how data have been stored in the list. |  |
+II | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | |
+III | Identifies the name of the list being used in this response | |
+IV | Describes what the data contained in the list represent in your program |  |
+V | Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list |  |
+
+Part C:
+Part of Part | Question | Answer | 
+--- | -------- | --------- |
+I | The first program code segment must be a student-developed procedure that: Defines the procedure’s name and return type (if necessary), contains and uses one or more parameters that have an effect on the functionality of the procedure, and implements an algorithm that includes sequencing, selection and iteration |  |
+II | The second program code segment must show where your student-developed procedure is being called in your program |  |
+III |  Describes in general what the identified procedure does and how it contributes to the overall functionality of the program|  |
+IV | Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it. |   |
+
+Part D:
+Part of Part | Question | Answer | 
+--- | -------- | --------- |
+I | Describes two calls to the procedure identified in written response3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute. | \ |
+II |  Describes what condition(s) is being tested by each call to the procedure |  |
+III | Identifies the result of each call |. |
