@@ -13,9 +13,9 @@ This Create Task Idea will allow the user to add books to a Wishlist by being pr
 Part A:
 Part of Part | Question | Answer | 
 --- | -------- | --------- |
-I | Describe the overall purpose of the program | |
-II | Describe what part of the program is being shown in the video |  |
-III | Describes the input and output of the program demonstrated in the video |  |
+I | Describe the overall purpose of the program | The overall purpose of the program is to produce a list for the user that has the books that they like. This list can be used a reference to find books they like. |
+II | Describe what part of the program is being shown in the video | TBD |
+III | Describes the input and output of the program demonstrated in the video | TBD |
 
 Part B:
 Part of Part | Question | Answer | 
