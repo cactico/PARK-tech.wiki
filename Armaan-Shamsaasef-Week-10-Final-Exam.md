@@ -1,6 +1,7 @@
 # AP CSP Practice MCQ Exam Corrections
 ## Score: 65/70 :)
 <img width="1301" alt="Screen Shot 2022-02-18 at 11 37 15 AM" src="https://user-images.githubusercontent.com/89277945/154751927-d78523aa-d37a-4608-8d17-d7cc98c80544.png">
+
 ### Q13 Collaboration benefits innovation development
 Collaboration often allows teams to break a complex problem into smaller parts, decreasing the size and complexity of tasks required of each team member therefore the answer I put does not make sense. While effective collaboration often benefits from a diversity of talents and perspectives, collaborators still need to develop strategies to resolve differences of opinion. This can be used throughout all of life skills, not just computing. Collaboration is very important for development.
 
@@ -40,7 +41,9 @@ Therefore it is only partially correct. The full correct answer would have to be
 ### 5.4 Notes
 - I accidentally got this wrong because I did not read the answer fully and went with the first answer that I thought looked correct. The correct answer is D and not A because crowdsourcing is the practice of obtaining input or information from a large number of people via the Internet. Therefore, this application would benefit from the use of crowdsourcing the most, as the application could allow users to contribute descriptions and photographs of landmarks.
 ### 5.5 Notes
-- These seemed very sensible and easy to understand and I got everything right about them on the quiz.
+- Plagirism and copying
+- Use of material by others creates legal concerns
+- NOT GOOD TO DO!!!
 ### 5.6 Notes 
 - Information on the Internet is hard to delete
 - Also used for other purposes
