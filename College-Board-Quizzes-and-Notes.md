@@ -20,10 +20,10 @@ Bias can be in all levels of software development
 5.4 
 Crowdsourcing can be collaborative playlists, kickstarters 
 Widespread info can lead to development of solutions, identification of problems, and spreading of results
-5.5
+5.5 <br>
 Plagiarism, copying
 Use of material by others, legal concerns
-5.6
+5.6 <br>
 Info on internet is hard to delete
 Info to social media can be used for other purposes
 PII stored online can be used for online shopping, enhance user experience
