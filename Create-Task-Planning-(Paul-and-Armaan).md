@@ -20,10 +20,10 @@ III | Describes the input and output of the program demonstrated in the video | 
 Part B:
 Part of Part | Question | Answer | 
 --- | -------- | --------- |
-I | The first program code segment must show how data have been stored in the list. |  |
-II | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | |
-III | Identifies the name of the list being used in this response | |
-IV | Describes what the data contained in the list represent in your program |  |
+I | The first program code segment must show how data have been stored in the list. | IMG |
+II | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | IMG|
+III | Identifies the name of the list being used in this response | ShuffledQ |
+IV | Describes what the data contained in the list represent in your program | The data in the list represents the questions being asked to the user. There are different books in the list that are prompted on the screen |
 V | Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list |  |
 
 Part C:
