@@ -38,7 +38,7 @@ Therefore it is only partially correct. The full correct answer would have to be
 - A sequential solution takes as long as the sum of all of its steps
 - A parallel computing solution takes as long as its sequential tasks plus the longest of its parallel tasks.
 - The “speedup” of a parallel solution is measured in the time it took to complete the task sequentially divided by the time it took to complete the task when done in parallel
-### 5.4 Notes
+### 5.4 Notes/ Corrections
 - I accidentally got this wrong because I did not read the answer fully and went with the first answer that I thought looked correct. The correct answer is D and not A because crowdsourcing is the practice of obtaining input or information from a large number of people via the Internet. Therefore, this application would benefit from the use of crowdsourcing the most, as the application could allow users to contribute descriptions and photographs of landmarks.
 ### 5.5 Notes
 - Plagirism and copying
