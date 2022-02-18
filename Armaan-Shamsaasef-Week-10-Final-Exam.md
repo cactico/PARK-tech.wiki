@@ -22,10 +22,10 @@ Therefore it is only partially correct. The full correct answer would have to be
 # Notes 5.1 5.2 5.3 5.4 5.5 and Quiz SCORES
 <img width="1152" alt="Screen Shot 2022-02-18 at 11 49 18 AM" src="https://user-images.githubusercontent.com/89277945/154751954-bb725c9d-3dd3-45fd-b396-1598c894acc5.png">
 
-### 5.1
+### 5.1 Notes
 - Creating Innovation designed with grouping
 - Single effects can be viewed as beneficial and harmful by different or same people
-### 5.2
+### 5.2 Notes
 - A decidable problem is a decision problem for which an algorithm can be written to produce a correct output for all inputs
 - An undecidable problem is one for which no algorithm can be constructed that is always capable of providing a correct yes-or-no answer.
 - An undecidable problem may have some instances that have an algorithmic solution, but there is no algorithmic solution that could solve all instances of the problem
