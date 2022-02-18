@@ -1,5 +1,6 @@
 # AP CSP Practice MCQ Exam Corrections
 ## Score: 65/70 :)
+<img width="1301" alt="Screen Shot 2022-02-18 at 11 37 15 AM" src="https://user-images.githubusercontent.com/89277945/154751927-d78523aa-d37a-4608-8d17-d7cc98c80544.png">
 ### Q13 Collaboration benefits innovation development
 Collaboration often allows teams to break a complex problem into smaller parts, decreasing the size and complexity of tasks required of each team member therefore the answer I put does not make sense. While effective collaboration often benefits from a diversity of talents and perspectives, collaborators still need to develop strategies to resolve differences of opinion. This can be used throughout all of life skills, not just computing. Collaboration is very important for development.
 
@@ -17,7 +18,9 @@ This code segment assigns the characters from the start of the string to one pas
 , if oldStr is "best" and n is 3, the code segment assigns "best" to left, "est" to right, and "bestest" to newStr. 
 Therefore it is only partially correct. The full correct answer would have to be by the code segment assigning the characters to the left of position n to newStr. The code segment then concatenates newStr with the substring consisting of the characters to the right of position n. This can be fixed through practicing more de like this.
 
-# Notes 5.1 5.2 5.3 5.4 5.5
+# Notes 5.1 5.2 5.3 5.4 5.5 and Quiz SCORES
+<img width="1152" alt="Screen Shot 2022-02-18 at 11 49 18 AM" src="https://user-images.githubusercontent.com/89277945/154751954-bb725c9d-3dd3-45fd-b396-1598c894acc5.png">
+
 ### 5.1
 - Creating Innovation designed with grouping
 - Single effects can be viewed as beneficial and harmful by different or same people
@@ -35,16 +38,12 @@ Therefore it is only partially correct. The full correct answer would have to be
 - A parallel computing solution takes as long as its sequential tasks plus the longest of its parallel tasks.
 - The “speedup” of a parallel solution is measured in the time it took to complete the task sequentially divided by the time it took to complete the task when done in parallel
 ### 5.4 Notes
-- I accidentally got this wrong because I did not read the answer fully and went with the first answer that I though looked right. The correct answer is D and not A because crowdsourcing is the practice of obtaining input or information from a large number of people via the Internet. Therefore, this application would benefit from the use of crowdsourcing the most, as the application could allow users to contribute descriptions and photographs of landmarks.
+- I accidentally got this wrong because I did not read the answer fully and went with the first answer that I thought looked correct. The correct answer is D and not A because crowdsourcing is the practice of obtaining input or information from a large number of people via the Internet. Therefore, this application would benefit from the use of crowdsourcing the most, as the application could allow users to contribute descriptions and photographs of landmarks.
 ### 5.5 Notes
 - These seemed very sensible and easy to understand and I got everything right about them on the quiz.
 ### 5.6 Notes 
 - Information on the Internet is hard to delete
 - Also used for other purposes
-<img width="1301" alt="Screen Shot 2022-02-18 at 11 37 15 AM" src="https://user-images.githubusercontent.com/89277945/154751305-d3ad24c0-1515-4aee-972b-24d7043d94ca.png">
-
-
-
 
 
 
