@@ -31,7 +31,7 @@ Part of Part | Question | Answer |
 --- | -------- | --------- |
 I | The first program code segment must be a student-developed procedure that: Defines the procedure’s name and return type (if necessary), contains and uses one or more parameters that have an effect on the functionality of the procedure, and implements an algorithm that includes sequencing, selection and iteration | ![image](https://cdn.discordapp.com/attachments/749509501773807677/945741909127753758/Screen_Shot_2022-02-22_at_9.58.09_AM.png) |
 II | The second program code segment must show where your student-developed procedure is being called in your program | Runs the function with its own specific parameter ![image](https://cdn.discordapp.com/attachments/749509501773807677/945741909509427200/Screen_Shot_2022-02-22_at_9.58.57_AM.png) |
-III |  Describes in general what the identified procedure does and how it contributes to the overall functionality of the program|  |
+III |  Describes in general what the identified procedure does and how it contributes to the overall functionality of the program| This procedure basically prompts the user with a book and the option to add it to the list or not. It starts of by taking the parameter that is chosen by the user and uses it to shuffle the books to prompt the user. It then creates the first question'''''' |
 IV | Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it. |   |
 
 Part D:
