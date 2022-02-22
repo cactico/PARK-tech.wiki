@@ -38,5 +38,5 @@ Part D:
 Part of Part | Question | Answer | 
 --- | -------- | --------- |
 I | Describes two calls to the procedure identified in written response3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute. | ![image](https://cdn.discordapp.com/attachments/749509501773807677/945741908720894042/Screen_Shot_2022-02-22_at_12.52.12_AM.png) |
-II |  Describes what condition(s) is being tested by each call to the procedure |  |
-III | Identifies the result of each call |. |
+II |  Describes what condition(s) is being tested by each call to the procedure | Condition of first: ; Second:|
+III | Identifies the result of each call | Result of First: ; Second:|
