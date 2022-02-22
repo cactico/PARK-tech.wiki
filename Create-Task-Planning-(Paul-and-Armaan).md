@@ -21,7 +21,7 @@ Part B:
 Part of Part | Question | Answer | 
 --- | -------- | --------- |
 I | The first program code segment must show how data have been stored in the list. | The list for Sci-Fi books ```sfbooks = ["Dune", "The Time Machine", "Brave New World", "The Fountain Trilogy", "Eyes of the Void"]```|
-II | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. |![image](https://cdn.discordapp.com/attachments/749509501773807677/945741909702357102/Screen_Shot_2022-02-22_at_12.07.44_AM.png)|
+II | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. |![image](https://cdn.discordapp.com/attachments/749509501773807677/945743260087902258/Screen_Shot_2022-02-22_at_10.05.29_AM.png)|
 III | Identifies the name of the list being used in this response | ```clist``` is a parameter in the function that takes the one of the lists and uses it to create a shuffled arrangement of the book category |
 IV | Describes what the data contained in the list represent in your program | The data in the list represents the books being prompted to the user. It is also used to create an output of what the user has selected. |
 V | Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list | The lists manage the complexity of the program because it stores all the data easily without having to extract it somewhere else. This could be run by an API, although it would be difficult to categorize the genre of each book. |
@@ -29,14 +29,14 @@ V | Explains how the selected list manages complexity in your program code by ex
 Part C:
 Part of Part | Question | Answer | 
 --- | -------- | --------- |
-I | The first program code segment must be a student-developed procedure that: Defines the procedure’s name and return type (if necessary), contains and uses one or more parameters that have an effect on the functionality of the procedure, and implements an algorithm that includes sequencing, selection and iteration |  |
-II | The second program code segment must show where your student-developed procedure is being called in your program |  |
+I | The first program code segment must be a student-developed procedure that: Defines the procedure’s name and return type (if necessary), contains and uses one or more parameters that have an effect on the functionality of the procedure, and implements an algorithm that includes sequencing, selection and iteration | ![image](https://cdn.discordapp.com/attachments/749509501773807677/945741909127753758/Screen_Shot_2022-02-22_at_9.58.09_AM.png) |
+II | The second program code segment must show where your student-developed procedure is being called in your program | Runs the function with its own specific parameter ![image](https://cdn.discordapp.com/attachments/749509501773807677/945741909509427200/Screen_Shot_2022-02-22_at_9.58.57_AM.png) |
 III |  Describes in general what the identified procedure does and how it contributes to the overall functionality of the program|  |
 IV | Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it. |   |
 
 Part D:
 Part of Part | Question | Answer | 
 --- | -------- | --------- |
-I | Describes two calls to the procedure identified in written response3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute. | \ |
+I | Describes two calls to the procedure identified in written response3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute. | ![image](https://cdn.discordapp.com/attachments/749509501773807677/945741908720894042/Screen_Shot_2022-02-22_at_12.52.12_AM.png) |
 II |  Describes what condition(s) is being tested by each call to the procedure |  |
 III | Identifies the result of each call |. |
