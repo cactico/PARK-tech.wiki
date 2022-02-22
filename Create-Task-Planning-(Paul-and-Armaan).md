@@ -14,14 +14,13 @@ Part A:
 Part of Part | Question | Answer | 
 --- | -------- | --------- |
 I | Describe the overall purpose of the program | The overall purpose of the program is to produce a list for the user that has the books that they like. This list can be used a reference to find books they like. |
-II | Describe what part of the program is being shown in the video | TBD |
-III | Describes the input and output of the program demonstrated in the video | TBD |
+II | Describe what part of the program is being shown in the video | The part in the program that is being shown is the the part where the input is taken and goes into whatever route it follows. It shows the conditions that have to be met for the program to go certain routes to produce an output. |
+III | Describes the input and output of the program demonstrated in the video | The input that is shown is where the user chooses to either add the book to a list or not. After 5 books have been prompted, the output will show the list created for the user |
 
 Part B:
 Part of Part | Question | Answer | 
 --- | -------- | --------- |
-I | The first program code segment must show how data have been stored in the list. | The list for Sci=Fi books```sfbooks = ["Dune", "The Time Machine", "Brave New World", "The Fountain Trilogy", "Eyes of the Void"]
-``` |
+I | The first program code segment must show how data have been stored in the list. | The list for Sci=Fi books ```sfbooks = ["Dune", "The Time Machine", "Brave New World", "The Fountain Trilogy", "Eyes of the Void"]```|
 II | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | IMG|
 III | Identifies the name of the list being used in this response | ```clist``` is a parameter in the function that takes the one of the lists and uses it to create a shuffled arrangement of the book category |
 IV | Describes what the data contained in the list represent in your program | The data in the list represents the books being prompted to the user. It is also used to create an output of what the user has selected. |
