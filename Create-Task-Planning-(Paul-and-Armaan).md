@@ -22,9 +22,9 @@ Part of Part | Question | Answer |
 --- | -------- | --------- |
 I | The first program code segment must show how data have been stored in the list. | IMG |
 II | The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. | IMG|
-III | Identifies the name of the list being used in this response | ShuffledQ |
-IV | Describes what the data contained in the list represent in your program | The data in the list represents the questions being asked to the user. There are different books in the list that are prompted on the screen |
-V | Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list |  |
+III | Identifies the name of the list being used in this response | ```clist``` is a parameter in the function that takes the one of the lists and uses it to create a shuffled arrangement of the book category |
+IV | Describes what the data contained in the list represent in your program | The data in the list represents the books being prompted to the user. It is also used to create an output of what the user has selected. |
+V | Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list | The lists manage the complexity of the program because it stores all the data easily without having to extract it somewhere else. This could be run by an API, although it would be difficult to categorize the genre of each book. |
 
 Part C:
 Part of Part | Question | Answer | 
