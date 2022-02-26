@@ -1,5 +1,5 @@
 3a. i. The overall purpose of this program is a fun hangman game, where the user can guess various authors and books. <br/>
-    ii. `As shown in the video, each button matches the corresponding letter of the alphabet and clicking the wrong ones will start to draw a hangman. With 7 mistakes, the game will end. <br/>`
+     ii. As shown in the video, each button matches the corresponding letter of the alphabet and clicking the wrong ones will start to draw a hangman. With 7 mistakes, the game will end. <br/>
     iii. The video shows the input buttons, to start to guess the word created. The output is either the dashes changing to the letter or the hangman, slowly appearing.<br/>
 3b. i.
 ![image](https://user-images.githubusercontent.com/28553165/155860146-a815ef95-af66-46de-99d9-aaf3f22f3390.png)
