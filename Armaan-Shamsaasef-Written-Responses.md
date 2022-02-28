@@ -1,6 +1,6 @@
 # WishLIST - Paul and Armaan
 ## Answers to Written Response
-### [Armaan Video](https://youtu.be/gamMwwdtFfI) -Done on the local running.
+### [Armaan Video](https://youtu.be/gamMwwdtFfI) - Done on the local.
 
 Part A:
 Sub-Part | Question | Answer | 
