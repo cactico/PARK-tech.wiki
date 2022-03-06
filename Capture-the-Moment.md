@@ -7,7 +7,7 @@ Images | Caption |
 <img width="500" src="https://cdn.discordapp.com/attachments/920911653686624286/950151867365724170/IMG_8958.jpg">| Here is another image of one of us checking out a Groups PBL|
 ## Written Responses
 **What can I do with Tech to improve mine or others education?**
- - Paul: I can create programs that allow uses to gain knowledge i
+ - Paul: I can create interactive programs that allow users to gain knowledge in a fun way. By using animations and designs in my program, I can make learning fun for people. I can also store a lot of information in my program so that the user can go beyond their education they receive at school or other places. This will greatly improve their learning ability because it can be easily accessed and has a lot of information at their fingertips.
  - Raiden:
  - Kurtis:
 
