@@ -1,13 +1,13 @@
 # Capture the Moment Images and Responses
 Images | Caption |
 --- | -------- |
-![image](https://cdn.discordapp.com/attachments/920911653686624286/950151668195033108/IMG_8964.jpg)| We saw some of the amazing designs that the 3D animation/Design class Created. It looked very professional|
-![image](https://cdn.discordapp.com/attachments/920911653686624286/950151868447875144/IMG_8955.jpg)|We also showed off the work that we put into our website to other people from other classes. They really enjoy the Create Task part of Our website|
-![image](https://cdn.discordapp.com/attachments/920911653686624286/950151668610240572/IMG_8962.jpg)| Other people from a different Computer Science even showed us their project and we could see the work they put into their PBL.|
+<img width="500" src="https://cdn.discordapp.com/attachments/920911653686624286/950151668195033108/IMG_8964.jpg">| We saw some of the amazing designs that the 3D animation/Design class Created. It looked very professional|
+<img width="500" src="https://cdn.discordapp.com/attachments/920911653686624286/950151868447875144/IMG_8955.jpg">|We also showed off the work that we put into our website to other people from other classes. They really enjoy the Create Task part of Our website|
+<img width="500" src="https://cdn.discordapp.com/attachments/920911653686624286/950151668610240572/IMG_8962.jpg">| Other people from a different Computer Science even showed us their project and we could see the work they put into their PBL.|
 ## Written Responses
 **What can I do with Tech to improve mine or others education?**
-Paul:
-Raiden:
-Kurtis:
+ - Paul:
+ - Raiden:
+ - Kurtis:
 
 
